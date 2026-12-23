@@ -1,0 +1,3274 @@
+{
+  "dataset": "HireCostIndex Employer Cost Dataset",
+  "publisher": "Cane Capital LLC",
+  "site": "https://hirecostindex.com/",
+  "description": "Statutory employer payroll contributions and mandatory extra payments for 10 countries and 8 US states plus US federal employer taxes, with rates, thresholds, caps, agencies, official source URLs and last-verified dates.",
+  "dateModified": "2026-12-21",
+  "methodology": "Each row is one statutory contribution or mandatory payment exactly as recorded in the calculator data files used by HireCostIndex. Rates are decimals (0.062 = 6.2%). Thresholds and caps are annual amounts in the jurisdiction currency unless the rate label says otherwise. Every row lists the official source URLs used to verify it.",
+  "recordCount": 87,
+  "license": "Free to cite, quote and reuse with attribution to the site name and a link to its /data/ page. Figures are informational estimates compiled from the cited primary sources; underlying government publications remain subject to their publishers' terms. See the site Terms of Use.",
+  "records": [
+    {
+      "jurisdiction": "Australia",
+      "jurisdictionType": "country",
+      "currency": "AUD",
+      "effectivePeriod": "2026–27 (from 1 July 2026, Payday Super)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/australia-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "ATO — Super guarantee rates and maximum contribution base",
+          "url": "https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds/super-guarantee"
+        },
+        {
+          "name": "ATO — What payments are qualifying earnings",
+          "url": "https://www.ato.gov.au/businesses-and-organisations/super-for-employers/paying-super-on-payday/what-payments-are-qualifying-earnings"
+        },
+        {
+          "name": "Payroll Tax Australia — harmonisation resources",
+          "url": "https://www.payrolltax.gov.au/harmonisation"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Superannuation Guarantee (SG)",
+      "rateLabel": "12% of qualifying earnings, up to $270,830/yr (2026–27)",
+      "rate": 0.12,
+      "threshold": null,
+      "cap": 270830,
+      "formula": "percent",
+      "agency": "Australian Taxation Office (ATO)",
+      "note": "",
+      "sourceUrls": "https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds/super-guarantee | https://www.ato.gov.au/businesses-and-organisations/super-for-employers/paying-super-on-payday/what-payments-are-qualifying-earnings | https://www.payrolltax.gov.au/harmonisation"
+    },
+    {
+      "jurisdiction": "Brazil",
+      "jurisdictionType": "country",
+      "currency": "BRL",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/brazil-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Lei 8.212/1991 art. 22 (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm"
+        },
+        {
+          "name": "Lei 8.036/1990 — FGTS (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
+        },
+        {
+          "name": "Lei 9.424/1996 art. 15 — salário-educação (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9424.htm"
+        },
+        {
+          "name": "Lei 4.090/1962 — 13th salary (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4090.htm"
+        },
+        {
+          "name": "Constituição Federal art. 7º, XVII (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "name": "INSS — Tabela de contribuição mensal 2026",
+          "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Employer INSS (contribuição patronal)",
+      "rateLabel": "20% of remuneration incl. 13th salary and vacation",
+      "rate": 0.2,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "Receita Federal do Brasil",
+      "note": "",
+      "sourceUrls": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm | https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm | https://www.planalto.gov.br/ccivil_03/leis/l9424.htm | https://www.planalto.gov.br/ccivil_03/leis/l4090.htm | https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm | https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal"
+    },
+    {
+      "jurisdiction": "Brazil",
+      "jurisdictionType": "country",
+      "currency": "BRL",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/brazil-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Lei 8.212/1991 art. 22 (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm"
+        },
+        {
+          "name": "Lei 8.036/1990 — FGTS (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
+        },
+        {
+          "name": "Lei 9.424/1996 art. 15 — salário-educação (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9424.htm"
+        },
+        {
+          "name": "Lei 4.090/1962 — 13th salary (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4090.htm"
+        },
+        {
+          "name": "Constituição Federal art. 7º, XVII (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "name": "INSS — Tabela de contribuição mensal 2026",
+          "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "RAT — work accident insurance (light-risk default, FAP 1.0)",
+      "rateLabel": "1%, 2% or 3% by risk level × FAP (0.5–2.0); 1% assumed",
+      "rate": 0.01,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "Receita Federal do Brasil",
+      "note": "",
+      "sourceUrls": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm | https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm | https://www.planalto.gov.br/ccivil_03/leis/l9424.htm | https://www.planalto.gov.br/ccivil_03/leis/l4090.htm | https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm | https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal"
+    },
+    {
+      "jurisdiction": "Brazil",
+      "jurisdictionType": "country",
+      "currency": "BRL",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/brazil-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Lei 8.212/1991 art. 22 (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm"
+        },
+        {
+          "name": "Lei 8.036/1990 — FGTS (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
+        },
+        {
+          "name": "Lei 9.424/1996 art. 15 — salário-educação (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9424.htm"
+        },
+        {
+          "name": "Lei 4.090/1962 — 13th salary (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4090.htm"
+        },
+        {
+          "name": "Constituição Federal art. 7º, XVII (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "name": "INSS — Tabela de contribuição mensal 2026",
+          "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Salário-educação",
+      "rateLabel": "2.5%",
+      "rate": 0.025,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "Receita Federal do Brasil",
+      "note": "",
+      "sourceUrls": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm | https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm | https://www.planalto.gov.br/ccivil_03/leis/l9424.htm | https://www.planalto.gov.br/ccivil_03/leis/l4090.htm | https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm | https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal"
+    },
+    {
+      "jurisdiction": "Brazil",
+      "jurisdictionType": "country",
+      "currency": "BRL",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/brazil-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Lei 8.212/1991 art. 22 (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm"
+        },
+        {
+          "name": "Lei 8.036/1990 — FGTS (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
+        },
+        {
+          "name": "Lei 9.424/1996 art. 15 — salário-educação (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9424.htm"
+        },
+        {
+          "name": "Lei 4.090/1962 — 13th salary (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4090.htm"
+        },
+        {
+          "name": "Constituição Federal art. 7º, XVII (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "name": "INSS — Tabela de contribuição mensal 2026",
+          "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "FGTS (severance fund)",
+      "rateLabel": "8% deposited monthly",
+      "rate": 0.08,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "Caixa Econômica Federal / FGTS",
+      "note": "",
+      "sourceUrls": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm | https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm | https://www.planalto.gov.br/ccivil_03/leis/l9424.htm | https://www.planalto.gov.br/ccivil_03/leis/l4090.htm | https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm | https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal"
+    },
+    {
+      "jurisdiction": "Brazil",
+      "jurisdictionType": "country",
+      "currency": "BRL",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/brazil-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Lei 8.212/1991 art. 22 (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm"
+        },
+        {
+          "name": "Lei 8.036/1990 — FGTS (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
+        },
+        {
+          "name": "Lei 9.424/1996 art. 15 — salário-educação (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9424.htm"
+        },
+        {
+          "name": "Lei 4.090/1962 — 13th salary (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4090.htm"
+        },
+        {
+          "name": "Constituição Federal art. 7º, XVII (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "name": "INSS — Tabela de contribuição mensal 2026",
+          "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal"
+        }
+      ],
+      "itemType": "mandatory extra payment",
+      "item": "13th salary (gratificação de Natal)",
+      "rateLabel": "One extra monthly salary per year (Lei 4.090/1962).",
+      "rate": 0.0833333333,
+      "agency": "",
+      "note": "fraction of annual salary",
+      "sourceUrls": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm | https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm | https://www.planalto.gov.br/ccivil_03/leis/l9424.htm | https://www.planalto.gov.br/ccivil_03/leis/l4090.htm | https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm | https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal"
+    },
+    {
+      "jurisdiction": "Brazil",
+      "jurisdictionType": "country",
+      "currency": "BRL",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/brazil-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Lei 8.212/1991 art. 22 (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm"
+        },
+        {
+          "name": "Lei 8.036/1990 — FGTS (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm"
+        },
+        {
+          "name": "Lei 9.424/1996 art. 15 — salário-educação (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9424.htm"
+        },
+        {
+          "name": "Lei 4.090/1962 — 13th salary (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4090.htm"
+        },
+        {
+          "name": "Constituição Federal art. 7º, XVII (Planalto)",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "name": "INSS — Tabela de contribuição mensal 2026",
+          "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal"
+        }
+      ],
+      "itemType": "mandatory extra payment",
+      "item": "Vacation pay + constitutional one-third",
+      "rateLabel": "30 days' vacation paid plus one-third (CF art. 7, XVII), equal to 1/9 of annual salary.",
+      "rate": 0.1111111111,
+      "agency": "",
+      "note": "fraction of annual salary",
+      "sourceUrls": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm | https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm | https://www.planalto.gov.br/ccivil_03/leis/l9424.htm | https://www.planalto.gov.br/ccivil_03/leis/l4090.htm | https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm | https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal"
+    },
+    {
+      "jurisdiction": "Canada",
+      "jurisdictionType": "country",
+      "currency": "CAD",
+      "effectivePeriod": "2026 (calendar year; 2027 rates published)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/canada-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "CRA — CPP contribution rates, maximums and exemptions",
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html"
+        },
+        {
+          "name": "Canada.ca — Contributions to the Canada Pension Plan",
+          "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html"
+        },
+        {
+          "name": "CRA — EI premium rates and maximums",
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Canada Pension Plan (CPP) — employer share",
+      "rateLabel": "5.95% of earnings between $3,500 and $74,600 (max $4,230.45)",
+      "rate": 0.0595,
+      "threshold": 3500,
+      "cap": 74600,
+      "formula": "percentAboveThreshold",
+      "agency": "Canada Revenue Agency",
+      "note": "",
+      "sourceUrls": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html | https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+    },
+    {
+      "jurisdiction": "Canada",
+      "jurisdictionType": "country",
+      "currency": "CAD",
+      "effectivePeriod": "2026 (calendar year; 2027 rates published)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/canada-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "CRA — CPP contribution rates, maximums and exemptions",
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html"
+        },
+        {
+          "name": "Canada.ca — Contributions to the Canada Pension Plan",
+          "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html"
+        },
+        {
+          "name": "CRA — EI premium rates and maximums",
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Second additional CPP (CPP2) — employer share",
+      "rateLabel": "4.00% of earnings between $74,600 and $85,000 (max $416)",
+      "rate": 0.04,
+      "threshold": null,
+      "cap": null,
+      "formula": "percentOfBand",
+      "agency": "Canada Revenue Agency",
+      "note": "",
+      "sourceUrls": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html | https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+    },
+    {
+      "jurisdiction": "Canada",
+      "jurisdictionType": "country",
+      "currency": "CAD",
+      "effectivePeriod": "2026 (calendar year; 2027 rates published)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/canada-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "CRA — CPP contribution rates, maximums and exemptions",
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html"
+        },
+        {
+          "name": "Canada.ca — Contributions to the Canada Pension Plan",
+          "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html"
+        },
+        {
+          "name": "CRA — EI premium rates and maximums",
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Employment Insurance (EI) — employer premium (1.4 × employee rate)",
+      "rateLabel": "2.282% (1.63% × 1.4), up to $68,900 (max $1,572.30)",
+      "rate": 0.02282,
+      "threshold": null,
+      "cap": 68900,
+      "formula": "percent",
+      "agency": "Canada Revenue Agency",
+      "note": "",
+      "sourceUrls": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html | https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+    },
+    {
+      "jurisdiction": "Germany",
+      "jurisdictionType": "country",
+      "currency": "EUR",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/germany-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Sozialversicherungsrechengrößen-Verordnung 2026 (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/svbezgrv_2026/BJNR1160A0025.html"
+        },
+        {
+          "name": "BMG — Beiträge der gesetzlichen Krankenversicherung",
+          "url": "https://www.bundesgesundheitsministerium.de/beitraege"
+        },
+        {
+          "name": "BMG — Finanzierung der Pflegeversicherung",
+          "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung"
+        },
+        {
+          "name": "§ 341 SGB III — Beitragssatz (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__341.html"
+        },
+        {
+          "name": "Deutsche Rentenversicherung — Änderungen zum 1. Januar 2027 (14 Dec 2026)",
+          "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Pressemitteilungen/Pressemitteilungen-aktuell/2026/2026-12-14-rv-aenderungen-2027"
+        },
+        {
+          "name": "Techniker Krankenkasse — Insolvenzgeldumlage 2026/2027",
+          "url": "https://www.tk.de/firmenkunden/versicherung/beitraege-faq-und-mehr/zahlen-und-grenzwerte/insolvenzgeldumlage-2047584"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Pension insurance (Rentenversicherung) — employer half",
+      "rateLabel": "9.30% (half of 18.6%), up to €101,400/yr",
+      "rate": 0.093,
+      "threshold": null,
+      "cap": 101400,
+      "formula": "percent",
+      "agency": "Deutsche Rentenversicherung",
+      "note": "",
+      "sourceUrls": "https://www.gesetze-im-internet.de/svbezgrv_2026/BJNR1160A0025.html | https://www.bundesgesundheitsministerium.de/beitraege | https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung | https://www.gesetze-im-internet.de/sgb_3/__341.html | https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Pressemitteilungen/Pressemitteilungen-aktuell/2026/2026-12-14-rv-aenderungen-2027 | https://www.tk.de/firmenkunden/versicherung/beitraege-faq-und-mehr/zahlen-und-grenzwerte/insolvenzgeldumlage-2047584"
+    },
+    {
+      "jurisdiction": "Germany",
+      "jurisdictionType": "country",
+      "currency": "EUR",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/germany-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Sozialversicherungsrechengrößen-Verordnung 2026 (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/svbezgrv_2026/BJNR1160A0025.html"
+        },
+        {
+          "name": "BMG — Beiträge der gesetzlichen Krankenversicherung",
+          "url": "https://www.bundesgesundheitsministerium.de/beitraege"
+        },
+        {
+          "name": "BMG — Finanzierung der Pflegeversicherung",
+          "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung"
+        },
+        {
+          "name": "§ 341 SGB III — Beitragssatz (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__341.html"
+        },
+        {
+          "name": "Deutsche Rentenversicherung — Änderungen zum 1. Januar 2027 (14 Dec 2026)",
+          "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Pressemitteilungen/Pressemitteilungen-aktuell/2026/2026-12-14-rv-aenderungen-2027"
+        },
+        {
+          "name": "Techniker Krankenkasse — Insolvenzgeldumlage 2026/2027",
+          "url": "https://www.tk.de/firmenkunden/versicherung/beitraege-faq-und-mehr/zahlen-und-grenzwerte/insolvenzgeldumlage-2047584"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Unemployment insurance (Arbeitslosenversicherung) — employer half",
+      "rateLabel": "1.30% (half of 2.6%), up to €101,400/yr",
+      "rate": 0.013,
+      "threshold": null,
+      "cap": 101400,
+      "formula": "percent",
+      "agency": "Bundesagentur für Arbeit",
+      "note": "",
+      "sourceUrls": "https://www.gesetze-im-internet.de/svbezgrv_2026/BJNR1160A0025.html | https://www.bundesgesundheitsministerium.de/beitraege | https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung | https://www.gesetze-im-internet.de/sgb_3/__341.html | https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Pressemitteilungen/Pressemitteilungen-aktuell/2026/2026-12-14-rv-aenderungen-2027 | https://www.tk.de/firmenkunden/versicherung/beitraege-faq-und-mehr/zahlen-und-grenzwerte/insolvenzgeldumlage-2047584"
+    },
+    {
+      "jurisdiction": "Germany",
+      "jurisdictionType": "country",
+      "currency": "EUR",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/germany-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Sozialversicherungsrechengrößen-Verordnung 2026 (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/svbezgrv_2026/BJNR1160A0025.html"
+        },
+        {
+          "name": "BMG — Beiträge der gesetzlichen Krankenversicherung",
+          "url": "https://www.bundesgesundheitsministerium.de/beitraege"
+        },
+        {
+          "name": "BMG — Finanzierung der Pflegeversicherung",
+          "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung"
+        },
+        {
+          "name": "§ 341 SGB III — Beitragssatz (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__341.html"
+        },
+        {
+          "name": "Deutsche Rentenversicherung — Änderungen zum 1. Januar 2027 (14 Dec 2026)",
+          "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Pressemitteilungen/Pressemitteilungen-aktuell/2026/2026-12-14-rv-aenderungen-2027"
+        },
+        {
+          "name": "Techniker Krankenkasse — Insolvenzgeldumlage 2026/2027",
+          "url": "https://www.tk.de/firmenkunden/versicherung/beitraege-faq-und-mehr/zahlen-und-grenzwerte/insolvenzgeldumlage-2047584"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Health insurance (Krankenversicherung) — employer half incl. average Zusatzbeitrag",
+      "rateLabel": "8.75% (half of 14.6% + 2.9% average additional contribution), up to €69,750/yr",
+      "rate": 0.0875,
+      "threshold": null,
+      "cap": 69750,
+      "formula": "percent",
+      "agency": "Bundesministerium für Gesundheit",
+      "note": "",
+      "sourceUrls": "https://www.gesetze-im-internet.de/svbezgrv_2026/BJNR1160A0025.html | https://www.bundesgesundheitsministerium.de/beitraege | https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung | https://www.gesetze-im-internet.de/sgb_3/__341.html | https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Pressemitteilungen/Pressemitteilungen-aktuell/2026/2026-12-14-rv-aenderungen-2027 | https://www.tk.de/firmenkunden/versicherung/beitraege-faq-und-mehr/zahlen-und-grenzwerte/insolvenzgeldumlage-2047584"
+    },
+    {
+      "jurisdiction": "Germany",
+      "jurisdictionType": "country",
+      "currency": "EUR",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/germany-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Sozialversicherungsrechengrößen-Verordnung 2026 (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/svbezgrv_2026/BJNR1160A0025.html"
+        },
+        {
+          "name": "BMG — Beiträge der gesetzlichen Krankenversicherung",
+          "url": "https://www.bundesgesundheitsministerium.de/beitraege"
+        },
+        {
+          "name": "BMG — Finanzierung der Pflegeversicherung",
+          "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung"
+        },
+        {
+          "name": "§ 341 SGB III — Beitragssatz (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__341.html"
+        },
+        {
+          "name": "Deutsche Rentenversicherung — Änderungen zum 1. Januar 2027 (14 Dec 2026)",
+          "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Pressemitteilungen/Pressemitteilungen-aktuell/2026/2026-12-14-rv-aenderungen-2027"
+        },
+        {
+          "name": "Techniker Krankenkasse — Insolvenzgeldumlage 2026/2027",
+          "url": "https://www.tk.de/firmenkunden/versicherung/beitraege-faq-und-mehr/zahlen-und-grenzwerte/insolvenzgeldumlage-2047584"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Long-term care insurance (Pflegeversicherung) — employer share",
+      "rateLabel": "1.80% (employer share of 3.6%; 1.30% in Saxony), up to €69,750/yr",
+      "rate": 0.018,
+      "threshold": null,
+      "cap": 69750,
+      "formula": "percent",
+      "agency": "Bundesministerium für Gesundheit",
+      "note": "",
+      "sourceUrls": "https://www.gesetze-im-internet.de/svbezgrv_2026/BJNR1160A0025.html | https://www.bundesgesundheitsministerium.de/beitraege | https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung | https://www.gesetze-im-internet.de/sgb_3/__341.html | https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Pressemitteilungen/Pressemitteilungen-aktuell/2026/2026-12-14-rv-aenderungen-2027 | https://www.tk.de/firmenkunden/versicherung/beitraege-faq-und-mehr/zahlen-und-grenzwerte/insolvenzgeldumlage-2047584"
+    },
+    {
+      "jurisdiction": "Germany",
+      "jurisdictionType": "country",
+      "currency": "EUR",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/germany-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Sozialversicherungsrechengrößen-Verordnung 2026 (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/svbezgrv_2026/BJNR1160A0025.html"
+        },
+        {
+          "name": "BMG — Beiträge der gesetzlichen Krankenversicherung",
+          "url": "https://www.bundesgesundheitsministerium.de/beitraege"
+        },
+        {
+          "name": "BMG — Finanzierung der Pflegeversicherung",
+          "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung"
+        },
+        {
+          "name": "§ 341 SGB III — Beitragssatz (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__341.html"
+        },
+        {
+          "name": "Deutsche Rentenversicherung — Änderungen zum 1. Januar 2027 (14 Dec 2026)",
+          "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Pressemitteilungen/Pressemitteilungen-aktuell/2026/2026-12-14-rv-aenderungen-2027"
+        },
+        {
+          "name": "Techniker Krankenkasse — Insolvenzgeldumlage 2026/2027",
+          "url": "https://www.tk.de/firmenkunden/versicherung/beitraege-faq-und-mehr/zahlen-und-grenzwerte/insolvenzgeldumlage-2047584"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Insolvency levy (Insolvenzgeldumlage)",
+      "rateLabel": "0.15% (2026), up to the pension ceiling",
+      "rate": 0.0015,
+      "threshold": null,
+      "cap": 101400,
+      "formula": "percent",
+      "agency": "Bundesagentur für Arbeit",
+      "note": "",
+      "sourceUrls": "https://www.gesetze-im-internet.de/svbezgrv_2026/BJNR1160A0025.html | https://www.bundesgesundheitsministerium.de/beitraege | https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung | https://www.gesetze-im-internet.de/sgb_3/__341.html | https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Pressemitteilungen/Pressemitteilungen-aktuell/2026/2026-12-14-rv-aenderungen-2027 | https://www.tk.de/firmenkunden/versicherung/beitraege-faq-und-mehr/zahlen-und-grenzwerte/insolvenzgeldumlage-2047584"
+    },
+    {
+      "jurisdiction": "India",
+      "jurisdictionType": "country",
+      "currency": "INR",
+      "effectivePeriod": "2026 (EPF wage ceiling ₹25,000/month from 17 Sep 2026)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/india-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Press Information Bureau — EPFO wage ceiling enhanced from ₹15,000 to ₹25,000 per month (23 Sep 2026)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314111"
+        },
+        {
+          "name": "EPFO Annual Report 2024-25",
+          "url": "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual-Report-2024-25.pdf"
+        },
+        {
+          "name": "EPFO present rates of contribution (contribution rate details)",
+          "url": "https://www.viipl.org/assets/NotificationCirculation/EPF/Contribution-Rate-details.pdf"
+        },
+        {
+          "name": "ESIC — Contribution",
+          "url": "https://esic.gov.in/contribution"
+        },
+        {
+          "name": "ESIC — Coverage",
+          "url": "https://www.esic.gov.in/coverage"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "EPF + EPS — employer contribution",
+      "rateLabel": "12% of PF wages, capped at ₹25,000/month (₹3,00,000/yr); 8.33% goes to EPS",
+      "rate": 0.12,
+      "threshold": null,
+      "cap": 300000,
+      "formula": "percent",
+      "agency": "Employees' Provident Fund Organisation (EPFO)",
+      "note": "",
+      "sourceUrls": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314111 | https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual-Report-2024-25.pdf | https://www.viipl.org/assets/NotificationCirculation/EPF/Contribution-Rate-details.pdf | https://esic.gov.in/contribution | https://www.esic.gov.in/coverage"
+    },
+    {
+      "jurisdiction": "India",
+      "jurisdictionType": "country",
+      "currency": "INR",
+      "effectivePeriod": "2026 (EPF wage ceiling ₹25,000/month from 17 Sep 2026)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/india-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Press Information Bureau — EPFO wage ceiling enhanced from ₹15,000 to ₹25,000 per month (23 Sep 2026)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314111"
+        },
+        {
+          "name": "EPFO Annual Report 2024-25",
+          "url": "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual-Report-2024-25.pdf"
+        },
+        {
+          "name": "EPFO present rates of contribution (contribution rate details)",
+          "url": "https://www.viipl.org/assets/NotificationCirculation/EPF/Contribution-Rate-details.pdf"
+        },
+        {
+          "name": "ESIC — Contribution",
+          "url": "https://esic.gov.in/contribution"
+        },
+        {
+          "name": "ESIC — Coverage",
+          "url": "https://www.esic.gov.in/coverage"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "EDLI (deposit-linked insurance) — employer",
+      "rateLabel": "0.50%, capped at ₹25,000/month",
+      "rate": 0.005,
+      "threshold": null,
+      "cap": 300000,
+      "formula": "percent",
+      "agency": "EPFO",
+      "note": "",
+      "sourceUrls": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314111 | https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual-Report-2024-25.pdf | https://www.viipl.org/assets/NotificationCirculation/EPF/Contribution-Rate-details.pdf | https://esic.gov.in/contribution | https://www.esic.gov.in/coverage"
+    },
+    {
+      "jurisdiction": "India",
+      "jurisdictionType": "country",
+      "currency": "INR",
+      "effectivePeriod": "2026 (EPF wage ceiling ₹25,000/month from 17 Sep 2026)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/india-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Press Information Bureau — EPFO wage ceiling enhanced from ₹15,000 to ₹25,000 per month (23 Sep 2026)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314111"
+        },
+        {
+          "name": "EPFO Annual Report 2024-25",
+          "url": "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual-Report-2024-25.pdf"
+        },
+        {
+          "name": "EPFO present rates of contribution (contribution rate details)",
+          "url": "https://www.viipl.org/assets/NotificationCirculation/EPF/Contribution-Rate-details.pdf"
+        },
+        {
+          "name": "ESIC — Contribution",
+          "url": "https://esic.gov.in/contribution"
+        },
+        {
+          "name": "ESIC — Coverage",
+          "url": "https://www.esic.gov.in/coverage"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "EPF administrative charges — employer",
+      "rateLabel": "0.50% (establishment minimum ₹500/month)",
+      "rate": 0.005,
+      "threshold": null,
+      "cap": 300000,
+      "formula": "percent",
+      "agency": "EPFO",
+      "note": "",
+      "sourceUrls": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314111 | https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual-Report-2024-25.pdf | https://www.viipl.org/assets/NotificationCirculation/EPF/Contribution-Rate-details.pdf | https://esic.gov.in/contribution | https://www.esic.gov.in/coverage"
+    },
+    {
+      "jurisdiction": "India",
+      "jurisdictionType": "country",
+      "currency": "INR",
+      "effectivePeriod": "2026 (EPF wage ceiling ₹25,000/month from 17 Sep 2026)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/india-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Press Information Bureau — EPFO wage ceiling enhanced from ₹15,000 to ₹25,000 per month (23 Sep 2026)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314111"
+        },
+        {
+          "name": "EPFO Annual Report 2024-25",
+          "url": "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual-Report-2024-25.pdf"
+        },
+        {
+          "name": "EPFO present rates of contribution (contribution rate details)",
+          "url": "https://www.viipl.org/assets/NotificationCirculation/EPF/Contribution-Rate-details.pdf"
+        },
+        {
+          "name": "ESIC — Contribution",
+          "url": "https://esic.gov.in/contribution"
+        },
+        {
+          "name": "ESIC — Coverage",
+          "url": "https://www.esic.gov.in/coverage"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Employees' State Insurance (ESI) — employer",
+      "rateLabel": "3.25% if monthly wages ≤ ₹21,000 (₹2,52,000/yr)",
+      "rate": 0.0325,
+      "threshold": null,
+      "cap": null,
+      "formula": "percentIfAtOrBelow",
+      "agency": "Employees' State Insurance Corporation (ESIC)",
+      "note": "",
+      "sourceUrls": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314111 | https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual-Report-2024-25.pdf | https://www.viipl.org/assets/NotificationCirculation/EPF/Contribution-Rate-details.pdf | https://esic.gov.in/contribution | https://www.esic.gov.in/coverage"
+    },
+    {
+      "jurisdiction": "Mexico",
+      "jurisdictionType": "country",
+      "currency": "MXN",
+      "effectivePeriod": "2026 (UMA from 1 Feb 2026; cesantía y vejez 2026 column)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/mexico-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Ley del Seguro Social (Cámara de Diputados, última reforma DOF 15-01-2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+        },
+        {
+          "name": "INEGI — UMA 2026",
+          "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf"
+        },
+        {
+          "name": "CONASAMI — Incremento a los salarios mínimos para 2026",
+          "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es"
+        },
+        {
+          "name": "INFONAVIT — Preguntas frecuentes para patrones",
+          "url": "https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones"
+        },
+        {
+          "name": "Ley Federal del Trabajo (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Riesgos de trabajo (Clase I)",
+      "rateLabel": "0.54355% of SBC (Class I prima media; higher classes 1.13%–7.59%)",
+      "rate": null,
+      "threshold": null,
+      "cap": null,
+      "formula": null,
+      "agency": "IMSS",
+      "note": "",
+      "sourceUrls": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf | https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf | https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es | https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones | https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+    },
+    {
+      "jurisdiction": "Mexico",
+      "jurisdictionType": "country",
+      "currency": "MXN",
+      "effectivePeriod": "2026 (UMA from 1 Feb 2026; cesantía y vejez 2026 column)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/mexico-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Ley del Seguro Social (Cámara de Diputados, última reforma DOF 15-01-2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+        },
+        {
+          "name": "INEGI — UMA 2026",
+          "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf"
+        },
+        {
+          "name": "CONASAMI — Incremento a los salarios mínimos para 2026",
+          "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es"
+        },
+        {
+          "name": "INFONAVIT — Preguntas frecuentes para patrones",
+          "url": "https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones"
+        },
+        {
+          "name": "Ley Federal del Trabajo (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Enfermedades y maternidad — cuota fija",
+      "rateLabel": "20.40% of daily UMA",
+      "rate": null,
+      "threshold": null,
+      "cap": null,
+      "formula": null,
+      "agency": "IMSS",
+      "note": "",
+      "sourceUrls": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf | https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf | https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es | https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones | https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+    },
+    {
+      "jurisdiction": "Mexico",
+      "jurisdictionType": "country",
+      "currency": "MXN",
+      "effectivePeriod": "2026 (UMA from 1 Feb 2026; cesantía y vejez 2026 column)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/mexico-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Ley del Seguro Social (Cámara de Diputados, última reforma DOF 15-01-2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+        },
+        {
+          "name": "INEGI — UMA 2026",
+          "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf"
+        },
+        {
+          "name": "CONASAMI — Incremento a los salarios mínimos para 2026",
+          "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es"
+        },
+        {
+          "name": "INFONAVIT — Preguntas frecuentes para patrones",
+          "url": "https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones"
+        },
+        {
+          "name": "Ley Federal del Trabajo (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Enfermedades y maternidad — excedente",
+      "rateLabel": "1.10% of SBC above 3 UMA",
+      "rate": null,
+      "threshold": null,
+      "cap": null,
+      "formula": null,
+      "agency": "IMSS",
+      "note": "",
+      "sourceUrls": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf | https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf | https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es | https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones | https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+    },
+    {
+      "jurisdiction": "Mexico",
+      "jurisdictionType": "country",
+      "currency": "MXN",
+      "effectivePeriod": "2026 (UMA from 1 Feb 2026; cesantía y vejez 2026 column)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/mexico-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Ley del Seguro Social (Cámara de Diputados, última reforma DOF 15-01-2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+        },
+        {
+          "name": "INEGI — UMA 2026",
+          "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf"
+        },
+        {
+          "name": "CONASAMI — Incremento a los salarios mínimos para 2026",
+          "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es"
+        },
+        {
+          "name": "INFONAVIT — Preguntas frecuentes para patrones",
+          "url": "https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones"
+        },
+        {
+          "name": "Ley Federal del Trabajo (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Enfermedades y maternidad — prestaciones en dinero",
+      "rateLabel": "0.70% of SBC",
+      "rate": null,
+      "threshold": null,
+      "cap": null,
+      "formula": null,
+      "agency": "IMSS",
+      "note": "",
+      "sourceUrls": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf | https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf | https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es | https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones | https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+    },
+    {
+      "jurisdiction": "Mexico",
+      "jurisdictionType": "country",
+      "currency": "MXN",
+      "effectivePeriod": "2026 (UMA from 1 Feb 2026; cesantía y vejez 2026 column)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/mexico-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Ley del Seguro Social (Cámara de Diputados, última reforma DOF 15-01-2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+        },
+        {
+          "name": "INEGI — UMA 2026",
+          "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf"
+        },
+        {
+          "name": "CONASAMI — Incremento a los salarios mínimos para 2026",
+          "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es"
+        },
+        {
+          "name": "INFONAVIT — Preguntas frecuentes para patrones",
+          "url": "https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones"
+        },
+        {
+          "name": "Ley Federal del Trabajo (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Gastos médicos de pensionados",
+      "rateLabel": "1.05% of SBC",
+      "rate": null,
+      "threshold": null,
+      "cap": null,
+      "formula": null,
+      "agency": "IMSS",
+      "note": "",
+      "sourceUrls": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf | https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf | https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es | https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones | https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+    },
+    {
+      "jurisdiction": "Mexico",
+      "jurisdictionType": "country",
+      "currency": "MXN",
+      "effectivePeriod": "2026 (UMA from 1 Feb 2026; cesantía y vejez 2026 column)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/mexico-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Ley del Seguro Social (Cámara de Diputados, última reforma DOF 15-01-2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+        },
+        {
+          "name": "INEGI — UMA 2026",
+          "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf"
+        },
+        {
+          "name": "CONASAMI — Incremento a los salarios mínimos para 2026",
+          "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es"
+        },
+        {
+          "name": "INFONAVIT — Preguntas frecuentes para patrones",
+          "url": "https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones"
+        },
+        {
+          "name": "Ley Federal del Trabajo (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Invalidez y vida",
+      "rateLabel": "1.75% of SBC",
+      "rate": null,
+      "threshold": null,
+      "cap": null,
+      "formula": null,
+      "agency": "IMSS",
+      "note": "",
+      "sourceUrls": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf | https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf | https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es | https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones | https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+    },
+    {
+      "jurisdiction": "Mexico",
+      "jurisdictionType": "country",
+      "currency": "MXN",
+      "effectivePeriod": "2026 (UMA from 1 Feb 2026; cesantía y vejez 2026 column)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/mexico-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Ley del Seguro Social (Cámara de Diputados, última reforma DOF 15-01-2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+        },
+        {
+          "name": "INEGI — UMA 2026",
+          "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf"
+        },
+        {
+          "name": "CONASAMI — Incremento a los salarios mínimos para 2026",
+          "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es"
+        },
+        {
+          "name": "INFONAVIT — Preguntas frecuentes para patrones",
+          "url": "https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones"
+        },
+        {
+          "name": "Ley Federal del Trabajo (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Guarderías y prestaciones sociales",
+      "rateLabel": "1.00% of SBC",
+      "rate": null,
+      "threshold": null,
+      "cap": null,
+      "formula": null,
+      "agency": "IMSS",
+      "note": "",
+      "sourceUrls": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf | https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf | https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es | https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones | https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+    },
+    {
+      "jurisdiction": "Mexico",
+      "jurisdictionType": "country",
+      "currency": "MXN",
+      "effectivePeriod": "2026 (UMA from 1 Feb 2026; cesantía y vejez 2026 column)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/mexico-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Ley del Seguro Social (Cámara de Diputados, última reforma DOF 15-01-2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+        },
+        {
+          "name": "INEGI — UMA 2026",
+          "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf"
+        },
+        {
+          "name": "CONASAMI — Incremento a los salarios mínimos para 2026",
+          "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es"
+        },
+        {
+          "name": "INFONAVIT — Preguntas frecuentes para patrones",
+          "url": "https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones"
+        },
+        {
+          "name": "Ley Federal del Trabajo (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Retiro",
+      "rateLabel": "2.00% of SBC",
+      "rate": null,
+      "threshold": null,
+      "cap": null,
+      "formula": null,
+      "agency": "IMSS",
+      "note": "",
+      "sourceUrls": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf | https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf | https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es | https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones | https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+    },
+    {
+      "jurisdiction": "Mexico",
+      "jurisdictionType": "country",
+      "currency": "MXN",
+      "effectivePeriod": "2026 (UMA from 1 Feb 2026; cesantía y vejez 2026 column)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/mexico-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Ley del Seguro Social (Cámara de Diputados, última reforma DOF 15-01-2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+        },
+        {
+          "name": "INEGI — UMA 2026",
+          "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf"
+        },
+        {
+          "name": "CONASAMI — Incremento a los salarios mínimos para 2026",
+          "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es"
+        },
+        {
+          "name": "INFONAVIT — Preguntas frecuentes para patrones",
+          "url": "https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones"
+        },
+        {
+          "name": "Ley Federal del Trabajo (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Cesantía en edad avanzada y vejez",
+      "rateLabel": "3.150%–7.513% of SBC by UMA bracket (2026)",
+      "rate": null,
+      "threshold": null,
+      "cap": null,
+      "formula": null,
+      "agency": "IMSS",
+      "note": "",
+      "sourceUrls": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf | https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf | https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es | https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones | https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+    },
+    {
+      "jurisdiction": "Mexico",
+      "jurisdictionType": "country",
+      "currency": "MXN",
+      "effectivePeriod": "2026 (UMA from 1 Feb 2026; cesantía y vejez 2026 column)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/mexico-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Ley del Seguro Social (Cámara de Diputados, última reforma DOF 15-01-2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+        },
+        {
+          "name": "INEGI — UMA 2026",
+          "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf"
+        },
+        {
+          "name": "CONASAMI — Incremento a los salarios mínimos para 2026",
+          "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es"
+        },
+        {
+          "name": "INFONAVIT — Preguntas frecuentes para patrones",
+          "url": "https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones"
+        },
+        {
+          "name": "Ley Federal del Trabajo (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "INFONAVIT",
+      "rateLabel": "5.00% of SBC",
+      "rate": null,
+      "threshold": null,
+      "cap": null,
+      "formula": null,
+      "agency": "INFONAVIT",
+      "note": "",
+      "sourceUrls": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf | https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf | https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es | https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones | https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+    },
+    {
+      "jurisdiction": "Mexico",
+      "jurisdictionType": "country",
+      "currency": "MXN",
+      "effectivePeriod": "2026 (UMA from 1 Feb 2026; cesantía y vejez 2026 column)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/mexico-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Ley del Seguro Social (Cámara de Diputados, última reforma DOF 15-01-2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+        },
+        {
+          "name": "INEGI — UMA 2026",
+          "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf"
+        },
+        {
+          "name": "CONASAMI — Incremento a los salarios mínimos para 2026",
+          "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es"
+        },
+        {
+          "name": "INFONAVIT — Preguntas frecuentes para patrones",
+          "url": "https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones"
+        },
+        {
+          "name": "Ley Federal del Trabajo (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+        }
+      ],
+      "itemType": "mandatory extra payment",
+      "item": "Aguinaldo (Christmas bonus)",
+      "rateLabel": "At least 15 days' salary (LFT art. 87) = 15/365 of annual salary.",
+      "rate": 0.0410958904,
+      "agency": "",
+      "note": "fraction of annual salary",
+      "sourceUrls": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf | https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf | https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es | https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones | https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+    },
+    {
+      "jurisdiction": "Mexico",
+      "jurisdictionType": "country",
+      "currency": "MXN",
+      "effectivePeriod": "2026 (UMA from 1 Feb 2026; cesantía y vejez 2026 column)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/mexico-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "Ley del Seguro Social (Cámara de Diputados, última reforma DOF 15-01-2026)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf"
+        },
+        {
+          "name": "INEGI — UMA 2026",
+          "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf"
+        },
+        {
+          "name": "CONASAMI — Incremento a los salarios mínimos para 2026",
+          "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es"
+        },
+        {
+          "name": "INFONAVIT — Preguntas frecuentes para patrones",
+          "url": "https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones"
+        },
+        {
+          "name": "Ley Federal del Trabajo (Cámara de Diputados)",
+          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+        }
+      ],
+      "itemType": "mandatory extra payment",
+      "item": "Prima vacacional (vacation premium)",
+      "rateLabel": "At least 25% of vacation pay; 12 vacation days in year one (LFT arts. 76, 80) = 3/365.",
+      "rate": 0.0082191781,
+      "agency": "",
+      "note": "fraction of annual salary",
+      "sourceUrls": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf | https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf | https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es | https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones | https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf"
+    },
+    {
+      "jurisdiction": "Philippines",
+      "jurisdictionType": "country",
+      "currency": "PHP",
+      "effectivePeriod": "2026 (SSS schedule effective January 2025; PhilHealth 5%)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/philippines-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "SSS — Contribution Table (Circular No. 2024-006, effective January 2025)",
+          "url": "https://www.sss.gov.ph/sss-contribution-table/"
+        },
+        {
+          "name": "PhilHealth Advisory No. 2025-0002 — Premium contribution for direct contributors",
+          "url": "https://www.philhealth.gov.ph/advisories/2025/PA2025-0002.pdf"
+        },
+        {
+          "name": "Presidential Communications Office — Pag-IBIG new rates starting February 2024",
+          "url": "https://pco.gov.ph/other_releases/pag-ibig-members-to-gain-more-benefits-under-new-rates-starting-february-2024/"
+        },
+        {
+          "name": "Presidential Decree No. 851 (Lawphil)",
+          "url": "https://lawphil.net/statutes/presdecs/pd1975/pd_851_1975.html"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "SSS — employer share (regular SS + MPF + EC)",
+      "rateLabel": "10% employer share of MSC (₱5,000–₱35,000) + EC ₱10/₱30 per month",
+      "rate": null,
+      "threshold": null,
+      "cap": null,
+      "formula": "monthlyTableAnnualized",
+      "agency": "Social Security System (SSS)",
+      "note": "",
+      "sourceUrls": "https://www.sss.gov.ph/sss-contribution-table/ | https://www.philhealth.gov.ph/advisories/2025/PA2025-0002.pdf | https://pco.gov.ph/other_releases/pag-ibig-members-to-gain-more-benefits-under-new-rates-starting-february-2024/ | https://lawphil.net/statutes/presdecs/pd1975/pd_851_1975.html"
+    },
+    {
+      "jurisdiction": "Philippines",
+      "jurisdictionType": "country",
+      "currency": "PHP",
+      "effectivePeriod": "2026 (SSS schedule effective January 2025; PhilHealth 5%)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/philippines-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "SSS — Contribution Table (Circular No. 2024-006, effective January 2025)",
+          "url": "https://www.sss.gov.ph/sss-contribution-table/"
+        },
+        {
+          "name": "PhilHealth Advisory No. 2025-0002 — Premium contribution for direct contributors",
+          "url": "https://www.philhealth.gov.ph/advisories/2025/PA2025-0002.pdf"
+        },
+        {
+          "name": "Presidential Communications Office — Pag-IBIG new rates starting February 2024",
+          "url": "https://pco.gov.ph/other_releases/pag-ibig-members-to-gain-more-benefits-under-new-rates-starting-february-2024/"
+        },
+        {
+          "name": "Presidential Decree No. 851 (Lawphil)",
+          "url": "https://lawphil.net/statutes/presdecs/pd1975/pd_851_1975.html"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "PhilHealth — employer half",
+      "rateLabel": "2.5% (half of 5%), income floor ₱10,000, ceiling ₱100,000 per month",
+      "rate": 0.025,
+      "threshold": null,
+      "cap": null,
+      "formula": "monthlyFloorCeilingPercent",
+      "agency": "Philippine Health Insurance Corporation",
+      "note": "",
+      "sourceUrls": "https://www.sss.gov.ph/sss-contribution-table/ | https://www.philhealth.gov.ph/advisories/2025/PA2025-0002.pdf | https://pco.gov.ph/other_releases/pag-ibig-members-to-gain-more-benefits-under-new-rates-starting-february-2024/ | https://lawphil.net/statutes/presdecs/pd1975/pd_851_1975.html"
+    },
+    {
+      "jurisdiction": "Philippines",
+      "jurisdictionType": "country",
+      "currency": "PHP",
+      "effectivePeriod": "2026 (SSS schedule effective January 2025; PhilHealth 5%)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/philippines-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "SSS — Contribution Table (Circular No. 2024-006, effective January 2025)",
+          "url": "https://www.sss.gov.ph/sss-contribution-table/"
+        },
+        {
+          "name": "PhilHealth Advisory No. 2025-0002 — Premium contribution for direct contributors",
+          "url": "https://www.philhealth.gov.ph/advisories/2025/PA2025-0002.pdf"
+        },
+        {
+          "name": "Presidential Communications Office — Pag-IBIG new rates starting February 2024",
+          "url": "https://pco.gov.ph/other_releases/pag-ibig-members-to-gain-more-benefits-under-new-rates-starting-february-2024/"
+        },
+        {
+          "name": "Presidential Decree No. 851 (Lawphil)",
+          "url": "https://lawphil.net/statutes/presdecs/pd1975/pd_851_1975.html"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Pag-IBIG Fund — employer share",
+      "rateLabel": "2% of monthly compensation up to ₱10,000 (max ₱200/month)",
+      "rate": 0.02,
+      "threshold": null,
+      "cap": null,
+      "formula": "monthlyFloorCeilingPercent",
+      "agency": "Pag-IBIG Fund (HDMF)",
+      "note": "",
+      "sourceUrls": "https://www.sss.gov.ph/sss-contribution-table/ | https://www.philhealth.gov.ph/advisories/2025/PA2025-0002.pdf | https://pco.gov.ph/other_releases/pag-ibig-members-to-gain-more-benefits-under-new-rates-starting-february-2024/ | https://lawphil.net/statutes/presdecs/pd1975/pd_851_1975.html"
+    },
+    {
+      "jurisdiction": "Philippines",
+      "jurisdictionType": "country",
+      "currency": "PHP",
+      "effectivePeriod": "2026 (SSS schedule effective January 2025; PhilHealth 5%)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/philippines-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "SSS — Contribution Table (Circular No. 2024-006, effective January 2025)",
+          "url": "https://www.sss.gov.ph/sss-contribution-table/"
+        },
+        {
+          "name": "PhilHealth Advisory No. 2025-0002 — Premium contribution for direct contributors",
+          "url": "https://www.philhealth.gov.ph/advisories/2025/PA2025-0002.pdf"
+        },
+        {
+          "name": "Presidential Communications Office — Pag-IBIG new rates starting February 2024",
+          "url": "https://pco.gov.ph/other_releases/pag-ibig-members-to-gain-more-benefits-under-new-rates-starting-february-2024/"
+        },
+        {
+          "name": "Presidential Decree No. 851 (Lawphil)",
+          "url": "https://lawphil.net/statutes/presdecs/pd1975/pd_851_1975.html"
+        }
+      ],
+      "itemType": "mandatory extra payment",
+      "item": "13th-month pay",
+      "rateLabel": "1/12 of basic salary earned within the calendar year (PD 851).",
+      "rate": 0.0833333333,
+      "agency": "",
+      "note": "fraction of annual salary",
+      "sourceUrls": "https://www.sss.gov.ph/sss-contribution-table/ | https://www.philhealth.gov.ph/advisories/2025/PA2025-0002.pdf | https://pco.gov.ph/other_releases/pag-ibig-members-to-gain-more-benefits-under-new-rates-starting-february-2024/ | https://lawphil.net/statutes/presdecs/pd1975/pd_851_1975.html"
+    },
+    {
+      "jurisdiction": "Poland",
+      "jurisdictionType": "country",
+      "currency": "PLN",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/poland-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "ZUS — Finansowanie składek na ubezpieczenia społeczne",
+          "url": "https://www.zus.pl/pracujacy/system-ubezpieczen-spolecznych-w-polsce/finansowanie-skladek-na-ubezpieczenia-spoleczne"
+        },
+        {
+          "name": "ZUS — Składki na ubezpieczenia (2026 limits)",
+          "url": "https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia"
+        },
+        {
+          "name": "ZUS — FP, FS i FGŚP",
+          "url": "https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia/fp-fs-i-fgsp"
+        },
+        {
+          "name": "Portal PPK — Wpłata podstawowa pracodawcy i pracownika",
+          "url": "https://mojeppk.pl/strefa-wiedzy/ile-wynosi-wplata-podstawowa-pracodawcy-a-ile-pracownika"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Pension insurance (emerytalne) — employer half",
+      "rateLabel": "9.76%, up to PLN 282,600/yr",
+      "rate": 0.0976,
+      "threshold": null,
+      "cap": 282600,
+      "formula": "percent",
+      "agency": "ZUS",
+      "note": "",
+      "sourceUrls": "https://www.zus.pl/pracujacy/system-ubezpieczen-spolecznych-w-polsce/finansowanie-skladek-na-ubezpieczenia-spoleczne | https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia | https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia/fp-fs-i-fgsp | https://mojeppk.pl/strefa-wiedzy/ile-wynosi-wplata-podstawowa-pracodawcy-a-ile-pracownika"
+    },
+    {
+      "jurisdiction": "Poland",
+      "jurisdictionType": "country",
+      "currency": "PLN",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/poland-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "ZUS — Finansowanie składek na ubezpieczenia społeczne",
+          "url": "https://www.zus.pl/pracujacy/system-ubezpieczen-spolecznych-w-polsce/finansowanie-skladek-na-ubezpieczenia-spoleczne"
+        },
+        {
+          "name": "ZUS — Składki na ubezpieczenia (2026 limits)",
+          "url": "https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia"
+        },
+        {
+          "name": "ZUS — FP, FS i FGŚP",
+          "url": "https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia/fp-fs-i-fgsp"
+        },
+        {
+          "name": "Portal PPK — Wpłata podstawowa pracodawcy i pracownika",
+          "url": "https://mojeppk.pl/strefa-wiedzy/ile-wynosi-wplata-podstawowa-pracodawcy-a-ile-pracownika"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Disability/survivors insurance (rentowe) — employer share",
+      "rateLabel": "6.50%, up to PLN 282,600/yr",
+      "rate": 0.065,
+      "threshold": null,
+      "cap": 282600,
+      "formula": "percent",
+      "agency": "ZUS",
+      "note": "",
+      "sourceUrls": "https://www.zus.pl/pracujacy/system-ubezpieczen-spolecznych-w-polsce/finansowanie-skladek-na-ubezpieczenia-spoleczne | https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia | https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia/fp-fs-i-fgsp | https://mojeppk.pl/strefa-wiedzy/ile-wynosi-wplata-podstawowa-pracodawcy-a-ile-pracownika"
+    },
+    {
+      "jurisdiction": "Poland",
+      "jurisdictionType": "country",
+      "currency": "PLN",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/poland-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "ZUS — Finansowanie składek na ubezpieczenia społeczne",
+          "url": "https://www.zus.pl/pracujacy/system-ubezpieczen-spolecznych-w-polsce/finansowanie-skladek-na-ubezpieczenia-spoleczne"
+        },
+        {
+          "name": "ZUS — Składki na ubezpieczenia (2026 limits)",
+          "url": "https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia"
+        },
+        {
+          "name": "ZUS — FP, FS i FGŚP",
+          "url": "https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia/fp-fs-i-fgsp"
+        },
+        {
+          "name": "Portal PPK — Wpłata podstawowa pracodawcy i pracownika",
+          "url": "https://mojeppk.pl/strefa-wiedzy/ile-wynosi-wplata-podstawowa-pracodawcy-a-ile-pracownika"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Accident insurance (wypadkowe)",
+      "rateLabel": "1.67% for payers with up to 9 insured (varies by industry for larger payers)",
+      "rate": 0.0167,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "ZUS",
+      "note": "",
+      "sourceUrls": "https://www.zus.pl/pracujacy/system-ubezpieczen-spolecznych-w-polsce/finansowanie-skladek-na-ubezpieczenia-spoleczne | https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia | https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia/fp-fs-i-fgsp | https://mojeppk.pl/strefa-wiedzy/ile-wynosi-wplata-podstawowa-pracodawcy-a-ile-pracownika"
+    },
+    {
+      "jurisdiction": "Poland",
+      "jurisdictionType": "country",
+      "currency": "PLN",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/poland-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "ZUS — Finansowanie składek na ubezpieczenia społeczne",
+          "url": "https://www.zus.pl/pracujacy/system-ubezpieczen-spolecznych-w-polsce/finansowanie-skladek-na-ubezpieczenia-spoleczne"
+        },
+        {
+          "name": "ZUS — Składki na ubezpieczenia (2026 limits)",
+          "url": "https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia"
+        },
+        {
+          "name": "ZUS — FP, FS i FGŚP",
+          "url": "https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia/fp-fs-i-fgsp"
+        },
+        {
+          "name": "Portal PPK — Wpłata podstawowa pracodawcy i pracownika",
+          "url": "https://mojeppk.pl/strefa-wiedzy/ile-wynosi-wplata-podstawowa-pracodawcy-a-ile-pracownika"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Labour Fund (FP) + Solidarity Fund (FS)",
+      "rateLabel": "2.45% (FP 1.00% + FS 1.45%)",
+      "rate": 0.0245,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "ZUS",
+      "note": "",
+      "sourceUrls": "https://www.zus.pl/pracujacy/system-ubezpieczen-spolecznych-w-polsce/finansowanie-skladek-na-ubezpieczenia-spoleczne | https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia | https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia/fp-fs-i-fgsp | https://mojeppk.pl/strefa-wiedzy/ile-wynosi-wplata-podstawowa-pracodawcy-a-ile-pracownika"
+    },
+    {
+      "jurisdiction": "Poland",
+      "jurisdictionType": "country",
+      "currency": "PLN",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/poland-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "ZUS — Finansowanie składek na ubezpieczenia społeczne",
+          "url": "https://www.zus.pl/pracujacy/system-ubezpieczen-spolecznych-w-polsce/finansowanie-skladek-na-ubezpieczenia-spoleczne"
+        },
+        {
+          "name": "ZUS — Składki na ubezpieczenia (2026 limits)",
+          "url": "https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia"
+        },
+        {
+          "name": "ZUS — FP, FS i FGŚP",
+          "url": "https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia/fp-fs-i-fgsp"
+        },
+        {
+          "name": "Portal PPK — Wpłata podstawowa pracodawcy i pracownika",
+          "url": "https://mojeppk.pl/strefa-wiedzy/ile-wynosi-wplata-podstawowa-pracodawcy-a-ile-pracownika"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Guaranteed Employee Benefits Fund (FGŚP)",
+      "rateLabel": "0.10%",
+      "rate": 0.001,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "ZUS",
+      "note": "",
+      "sourceUrls": "https://www.zus.pl/pracujacy/system-ubezpieczen-spolecznych-w-polsce/finansowanie-skladek-na-ubezpieczenia-spoleczne | https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia | https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia/fp-fs-i-fgsp | https://mojeppk.pl/strefa-wiedzy/ile-wynosi-wplata-podstawowa-pracodawcy-a-ile-pracownika"
+    },
+    {
+      "jurisdiction": "Poland",
+      "jurisdictionType": "country",
+      "currency": "PLN",
+      "effectivePeriod": "2026 (calendar year)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/poland-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "ZUS — Finansowanie składek na ubezpieczenia społeczne",
+          "url": "https://www.zus.pl/pracujacy/system-ubezpieczen-spolecznych-w-polsce/finansowanie-skladek-na-ubezpieczenia-spoleczne"
+        },
+        {
+          "name": "ZUS — Składki na ubezpieczenia (2026 limits)",
+          "url": "https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia"
+        },
+        {
+          "name": "ZUS — FP, FS i FGŚP",
+          "url": "https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia/fp-fs-i-fgsp"
+        },
+        {
+          "name": "Portal PPK — Wpłata podstawowa pracodawcy i pracownika",
+          "url": "https://mojeppk.pl/strefa-wiedzy/ile-wynosi-wplata-podstawowa-pracodawcy-a-ile-pracownika"
+        }
+      ],
+      "itemType": "optional employer contribution",
+      "item": "PPK employee capital plan — employer basic payment (optional)",
+      "rateLabel": "1.5% if the employee participates in PPK",
+      "rate": 0.015,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "PFR Portal PPK",
+      "note": "",
+      "sourceUrls": "https://www.zus.pl/pracujacy/system-ubezpieczen-spolecznych-w-polsce/finansowanie-skladek-na-ubezpieczenia-spoleczne | https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia | https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia/fp-fs-i-fgsp | https://mojeppk.pl/strefa-wiedzy/ile-wynosi-wplata-podstawowa-pracodawcy-a-ile-pracownika"
+    },
+    {
+      "jurisdiction": "Spain",
+      "jurisdictionType": "country",
+      "currency": "EUR",
+      "effectivePeriod": "2026 (Orden PJC/297/2026)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/spain-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "BOE — Orden PJC/297/2026, cotización 2026",
+          "url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf"
+        },
+        {
+          "name": "BOE — Ley General de la Seguridad Social, DA 61ª tarifa de primas AT/EP 2026",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Common contingencies (contingencias comunes) — employer",
+      "rateLabel": "23.60%, up to €61,214.40/yr",
+      "rate": 0.236,
+      "threshold": null,
+      "cap": 61214.4,
+      "formula": "percent",
+      "agency": "Seguridad Social / TGSS",
+      "note": "",
+      "sourceUrls": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+    },
+    {
+      "jurisdiction": "Spain",
+      "jurisdictionType": "country",
+      "currency": "EUR",
+      "effectivePeriod": "2026 (Orden PJC/297/2026)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/spain-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "BOE — Orden PJC/297/2026, cotización 2026",
+          "url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf"
+        },
+        {
+          "name": "BOE — Ley General de la Seguridad Social, DA 61ª tarifa de primas AT/EP 2026",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Unemployment (desempleo) — employer, indefinite contract",
+      "rateLabel": "5.50% (6.70% for fixed-term contracts)",
+      "rate": 0.055,
+      "threshold": null,
+      "cap": 61214.4,
+      "formula": "percent",
+      "agency": "Seguridad Social / TGSS",
+      "note": "",
+      "sourceUrls": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+    },
+    {
+      "jurisdiction": "Spain",
+      "jurisdictionType": "country",
+      "currency": "EUR",
+      "effectivePeriod": "2026 (Orden PJC/297/2026)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/spain-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "BOE — Orden PJC/297/2026, cotización 2026",
+          "url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf"
+        },
+        {
+          "name": "BOE — Ley General de la Seguridad Social, DA 61ª tarifa de primas AT/EP 2026",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Wage Guarantee Fund (FOGASA)",
+      "rateLabel": "0.20%",
+      "rate": 0.002,
+      "threshold": null,
+      "cap": 61214.4,
+      "formula": "percent",
+      "agency": "FOGASA",
+      "note": "",
+      "sourceUrls": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+    },
+    {
+      "jurisdiction": "Spain",
+      "jurisdictionType": "country",
+      "currency": "EUR",
+      "effectivePeriod": "2026 (Orden PJC/297/2026)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/spain-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "BOE — Orden PJC/297/2026, cotización 2026",
+          "url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf"
+        },
+        {
+          "name": "BOE — Ley General de la Seguridad Social, DA 61ª tarifa de primas AT/EP 2026",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Vocational training (formación profesional) — employer",
+      "rateLabel": "0.60%",
+      "rate": 0.006,
+      "threshold": null,
+      "cap": 61214.4,
+      "formula": "percent",
+      "agency": "Seguridad Social / TGSS",
+      "note": "",
+      "sourceUrls": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+    },
+    {
+      "jurisdiction": "Spain",
+      "jurisdictionType": "country",
+      "currency": "EUR",
+      "effectivePeriod": "2026 (Orden PJC/297/2026)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/spain-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "BOE — Orden PJC/297/2026, cotización 2026",
+          "url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf"
+        },
+        {
+          "name": "BOE — Ley General de la Seguridad Social, DA 61ª tarifa de primas AT/EP 2026",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Intergenerational equity mechanism (MEI) — employer",
+      "rateLabel": "0.75% (of 0.90% total)",
+      "rate": 0.0075,
+      "threshold": null,
+      "cap": 61214.4,
+      "formula": "percent",
+      "agency": "Seguridad Social / TGSS",
+      "note": "",
+      "sourceUrls": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+    },
+    {
+      "jurisdiction": "Spain",
+      "jurisdictionType": "country",
+      "currency": "EUR",
+      "effectivePeriod": "2026 (Orden PJC/297/2026)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/spain-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "BOE — Orden PJC/297/2026, cotización 2026",
+          "url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf"
+        },
+        {
+          "name": "BOE — Ley General de la Seguridad Social, DA 61ª tarifa de primas AT/EP 2026",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Work accidents & occupational disease (AT/EP) — office work rate",
+      "rateLabel": "1.50% for office work (CNAE 62 IT, 69 legal/accounting); varies by activity",
+      "rate": 0.015,
+      "threshold": null,
+      "cap": 61214.4,
+      "formula": "percent",
+      "agency": "Seguridad Social / TGSS",
+      "note": "",
+      "sourceUrls": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+    },
+    {
+      "jurisdiction": "Spain",
+      "jurisdictionType": "country",
+      "currency": "EUR",
+      "effectivePeriod": "2026 (Orden PJC/297/2026)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/spain-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "BOE — Orden PJC/297/2026, cotización 2026",
+          "url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf"
+        },
+        {
+          "name": "BOE — Ley General de la Seguridad Social, DA 61ª tarifa de primas AT/EP 2026",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Additional solidarity contribution — employer share above maximum base",
+      "rateLabel": "0.96% / 1.04% / 1.22% employer on pay above €61,214.40/yr",
+      "rate": null,
+      "threshold": null,
+      "cap": null,
+      "formula": "spainSolidarity",
+      "agency": "Seguridad Social / TGSS",
+      "note": "",
+      "sourceUrls": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf | https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+    },
+    {
+      "jurisdiction": "United Kingdom",
+      "jurisdictionType": "country",
+      "currency": "GBP",
+      "effectivePeriod": "2026/27 tax year (6 Apr 2026 – 5 Apr 2027)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/uk-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "GOV.UK — Rates and thresholds for employers 2026 to 2027",
+          "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027"
+        },
+        {
+          "name": "GOV.UK — Workplace pensions: what you, your employer and the government pay",
+          "url": "https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay"
+        },
+        {
+          "name": "GOV.UK — Review of the AE earnings trigger and qualifying earnings band for 2026/27",
+          "url": "https://www.gov.uk/government/publications/review-of-the-automatic-enrolment-earnings-trigger-and-qualifying-earnings-band-for-202627"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Employer (secondary) Class 1 National Insurance",
+      "rateLabel": "15% above £5,000/yr Secondary Threshold",
+      "rate": 0.15,
+      "threshold": 5000,
+      "cap": null,
+      "formula": "percentAboveThreshold",
+      "agency": "HM Revenue & Customs (HMRC)",
+      "note": "",
+      "sourceUrls": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027 | https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay | https://www.gov.uk/government/publications/review-of-the-automatic-enrolment-earnings-trigger-and-qualifying-earnings-band-for-202627"
+    },
+    {
+      "jurisdiction": "United Kingdom",
+      "jurisdictionType": "country",
+      "currency": "GBP",
+      "effectivePeriod": "2026/27 tax year (6 Apr 2026 – 5 Apr 2027)",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/uk-employer-cost-calculator/",
+      "sources": [
+        {
+          "name": "GOV.UK — Rates and thresholds for employers 2026 to 2027",
+          "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027"
+        },
+        {
+          "name": "GOV.UK — Workplace pensions: what you, your employer and the government pay",
+          "url": "https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay"
+        },
+        {
+          "name": "GOV.UK — Review of the AE earnings trigger and qualifying earnings band for 2026/27",
+          "url": "https://www.gov.uk/government/publications/review-of-the-automatic-enrolment-earnings-trigger-and-qualifying-earnings-band-for-202627"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Workplace pension — statutory minimum employer contribution",
+      "rateLabel": "3% of qualifying earnings (£6,240–£50,270); applies if earnings exceed the £10,000 auto-enrolment trigger",
+      "rate": 0.03,
+      "threshold": 6240,
+      "cap": 50270,
+      "formula": "percentIfAbove",
+      "agency": "The Pensions Regulator / DWP",
+      "note": "",
+      "sourceUrls": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027 | https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay | https://www.gov.uk/government/publications/review-of-the-automatic-enrolment-earnings-trigger-and-qualifying-earnings-band-for-202627"
+    },
+    {
+      "jurisdiction": "California",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/california-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "EDD — Rates and Withholding",
+          "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Social Security (employer share)",
+      "rateLabel": "6.2% up to the 2026 wage base of $184,500",
+      "rate": 0.062,
+      "threshold": null,
+      "cap": 184500,
+      "formula": "percent",
+      "agency": "IRS / Social Security Administration",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/"
+    },
+    {
+      "jurisdiction": "California",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/california-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "EDD — Rates and Withholding",
+          "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Medicare (employer share)",
+      "rateLabel": "1.45%, no wage limit",
+      "rate": 0.0145,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "IRS",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/"
+    },
+    {
+      "jurisdiction": "California",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/california-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "EDD — Rates and Withholding",
+          "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "FUTA (net of 5.4% credit)",
+      "rateLabel": "0.6% on the first $7,000 (6.0% less 5.4% credit)",
+      "rate": 0.006,
+      "threshold": null,
+      "cap": 7000,
+      "formula": "percent",
+      "agency": "IRS / US Department of Labor",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/"
+    },
+    {
+      "jurisdiction": "California",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/california-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "EDD — Rates and Withholding",
+          "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "California state unemployment insurance (new-employer rate)",
+      "rateLabel": "3.4% new-employer UI rate for two to three years, first $7,000",
+      "rate": 0.034,
+      "threshold": null,
+      "cap": 7000,
+      "formula": "percent",
+      "agency": "California Employment Development Department",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/"
+    },
+    {
+      "jurisdiction": "California",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/california-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "EDD — Rates and Withholding",
+          "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "California Employment Training Tax (ETT)",
+      "rateLabel": "0.1% on the first $7,000 (2026)",
+      "rate": 0.001,
+      "threshold": null,
+      "cap": 7000,
+      "formula": "percent",
+      "agency": "California EDD",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/"
+    },
+    {
+      "jurisdiction": "Delaware",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/delaware-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "Delaware DOL — Employer Services",
+          "url": "https://labor.delaware.gov/divisions/unemployment-insurance/employer-services/"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Social Security (employer share)",
+      "rateLabel": "6.2% up to the 2026 wage base of $184,500",
+      "rate": 0.062,
+      "threshold": null,
+      "cap": 184500,
+      "formula": "percent",
+      "agency": "IRS / Social Security Administration",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://labor.delaware.gov/divisions/unemployment-insurance/employer-services/"
+    },
+    {
+      "jurisdiction": "Delaware",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/delaware-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "Delaware DOL — Employer Services",
+          "url": "https://labor.delaware.gov/divisions/unemployment-insurance/employer-services/"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Medicare (employer share)",
+      "rateLabel": "1.45%, no wage limit",
+      "rate": 0.0145,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "IRS",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://labor.delaware.gov/divisions/unemployment-insurance/employer-services/"
+    },
+    {
+      "jurisdiction": "Delaware",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/delaware-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "Delaware DOL — Employer Services",
+          "url": "https://labor.delaware.gov/divisions/unemployment-insurance/employer-services/"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "FUTA (net of 5.4% credit)",
+      "rateLabel": "0.6% on the first $7,000 (6.0% less 5.4% credit)",
+      "rate": 0.006,
+      "threshold": null,
+      "cap": 7000,
+      "formula": "percent",
+      "agency": "IRS / US Department of Labor",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://labor.delaware.gov/divisions/unemployment-insurance/employer-services/"
+    },
+    {
+      "jurisdiction": "Delaware",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/delaware-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "Delaware DOL — Employer Services",
+          "url": "https://labor.delaware.gov/divisions/unemployment-insurance/employer-services/"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Delaware state unemployment insurance (new-employer rate)",
+      "rateLabel": "1.0% new-employer rate for 2026, first $14,500",
+      "rate": 0.01,
+      "threshold": null,
+      "cap": 14500,
+      "formula": "percent",
+      "agency": "Delaware Department of Labor",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://labor.delaware.gov/divisions/unemployment-insurance/employer-services/"
+    },
+    {
+      "jurisdiction": "Florida",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/florida-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "Florida Department of Revenue — Reemployment Tax Rate Information",
+          "url": "https://floridarevenue.com/taxes/taxesfees/Pages/rt_rate.aspx"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Social Security (employer share)",
+      "rateLabel": "6.2% up to the 2026 wage base of $184,500",
+      "rate": 0.062,
+      "threshold": null,
+      "cap": 184500,
+      "formula": "percent",
+      "agency": "IRS / Social Security Administration",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://floridarevenue.com/taxes/taxesfees/Pages/rt_rate.aspx"
+    },
+    {
+      "jurisdiction": "Florida",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/florida-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "Florida Department of Revenue — Reemployment Tax Rate Information",
+          "url": "https://floridarevenue.com/taxes/taxesfees/Pages/rt_rate.aspx"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Medicare (employer share)",
+      "rateLabel": "1.45%, no wage limit",
+      "rate": 0.0145,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "IRS",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://floridarevenue.com/taxes/taxesfees/Pages/rt_rate.aspx"
+    },
+    {
+      "jurisdiction": "Florida",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/florida-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "Florida Department of Revenue — Reemployment Tax Rate Information",
+          "url": "https://floridarevenue.com/taxes/taxesfees/Pages/rt_rate.aspx"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "FUTA (net of 5.4% credit)",
+      "rateLabel": "0.6% on the first $7,000 (6.0% less 5.4% credit)",
+      "rate": 0.006,
+      "threshold": null,
+      "cap": 7000,
+      "formula": "percent",
+      "agency": "IRS / US Department of Labor",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://floridarevenue.com/taxes/taxesfees/Pages/rt_rate.aspx"
+    },
+    {
+      "jurisdiction": "Florida",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/florida-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "Florida Department of Revenue — Reemployment Tax Rate Information",
+          "url": "https://floridarevenue.com/taxes/taxesfees/Pages/rt_rate.aspx"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Florida state unemployment insurance (new-employer rate)",
+      "rateLabel": "2.7% initial rate, first $7,000",
+      "rate": 0.027,
+      "threshold": null,
+      "cap": 7000,
+      "formula": "percent",
+      "agency": "Florida Department of Revenue",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://floridarevenue.com/taxes/taxesfees/Pages/rt_rate.aspx"
+    },
+    {
+      "jurisdiction": "New York",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/new-york-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "NY DOL — Unemployment Insurance Rate Information",
+          "url": "https://dol.ny.gov/unemployment-insurance-rate-information"
+        },
+        {
+          "name": "NY DOL — UI wage base archive",
+          "url": "https://dol.ny.gov/bizserve/ui/prg/rate/wbarchive"
+        },
+        {
+          "name": "NYS Tax Department — NYS-50 Employer's Guide (2026)",
+          "url": "https://www.tax.ny.gov/forms/publications/wt/nys50.htm"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Social Security (employer share)",
+      "rateLabel": "6.2% up to the 2026 wage base of $184,500",
+      "rate": 0.062,
+      "threshold": null,
+      "cap": 184500,
+      "formula": "percent",
+      "agency": "IRS / Social Security Administration",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://dol.ny.gov/unemployment-insurance-rate-information | https://dol.ny.gov/bizserve/ui/prg/rate/wbarchive | https://www.tax.ny.gov/forms/publications/wt/nys50.htm"
+    },
+    {
+      "jurisdiction": "New York",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/new-york-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "NY DOL — Unemployment Insurance Rate Information",
+          "url": "https://dol.ny.gov/unemployment-insurance-rate-information"
+        },
+        {
+          "name": "NY DOL — UI wage base archive",
+          "url": "https://dol.ny.gov/bizserve/ui/prg/rate/wbarchive"
+        },
+        {
+          "name": "NYS Tax Department — NYS-50 Employer's Guide (2026)",
+          "url": "https://www.tax.ny.gov/forms/publications/wt/nys50.htm"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Medicare (employer share)",
+      "rateLabel": "1.45%, no wage limit",
+      "rate": 0.0145,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "IRS",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://dol.ny.gov/unemployment-insurance-rate-information | https://dol.ny.gov/bizserve/ui/prg/rate/wbarchive | https://www.tax.ny.gov/forms/publications/wt/nys50.htm"
+    },
+    {
+      "jurisdiction": "New York",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/new-york-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "NY DOL — Unemployment Insurance Rate Information",
+          "url": "https://dol.ny.gov/unemployment-insurance-rate-information"
+        },
+        {
+          "name": "NY DOL — UI wage base archive",
+          "url": "https://dol.ny.gov/bizserve/ui/prg/rate/wbarchive"
+        },
+        {
+          "name": "NYS Tax Department — NYS-50 Employer's Guide (2026)",
+          "url": "https://www.tax.ny.gov/forms/publications/wt/nys50.htm"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "FUTA (net of 5.4% credit)",
+      "rateLabel": "0.6% on the first $7,000 (6.0% less 5.4% credit)",
+      "rate": 0.006,
+      "threshold": null,
+      "cap": 7000,
+      "formula": "percent",
+      "agency": "IRS / US Department of Labor",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://dol.ny.gov/unemployment-insurance-rate-information | https://dol.ny.gov/bizserve/ui/prg/rate/wbarchive | https://www.tax.ny.gov/forms/publications/wt/nys50.htm"
+    },
+    {
+      "jurisdiction": "New York",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/new-york-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "NY DOL — Unemployment Insurance Rate Information",
+          "url": "https://dol.ny.gov/unemployment-insurance-rate-information"
+        },
+        {
+          "name": "NY DOL — UI wage base archive",
+          "url": "https://dol.ny.gov/bizserve/ui/prg/rate/wbarchive"
+        },
+        {
+          "name": "NYS Tax Department — NYS-50 Employer's Guide (2026)",
+          "url": "https://www.tax.ny.gov/forms/publications/wt/nys50.htm"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "New York state unemployment insurance (new-employer rate)",
+      "rateLabel": "4.1% new-employer rate for 2026, first $17,600",
+      "rate": 0.041,
+      "threshold": null,
+      "cap": 17600,
+      "formula": "percent",
+      "agency": "New York State Department of Labor",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://dol.ny.gov/unemployment-insurance-rate-information | https://dol.ny.gov/bizserve/ui/prg/rate/wbarchive | https://www.tax.ny.gov/forms/publications/wt/nys50.htm"
+    },
+    {
+      "jurisdiction": "New York",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/new-york-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "NY DOL — Unemployment Insurance Rate Information",
+          "url": "https://dol.ny.gov/unemployment-insurance-rate-information"
+        },
+        {
+          "name": "NY DOL — UI wage base archive",
+          "url": "https://dol.ny.gov/bizserve/ui/prg/rate/wbarchive"
+        },
+        {
+          "name": "NYS Tax Department — NYS-50 Employer's Guide (2026)",
+          "url": "https://www.tax.ny.gov/forms/publications/wt/nys50.htm"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "New York Re-employment Service Fund",
+      "rateLabel": "0.075% on wages up to the UI wage base",
+      "rate": 0.00075,
+      "threshold": null,
+      "cap": 17600,
+      "formula": "percent",
+      "agency": "New York State Department of Labor",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://dol.ny.gov/unemployment-insurance-rate-information | https://dol.ny.gov/bizserve/ui/prg/rate/wbarchive | https://www.tax.ny.gov/forms/publications/wt/nys50.htm"
+    },
+    {
+      "jurisdiction": "Texas",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/texas-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "TWC — New Texas Employer Information",
+          "url": "https://www.twc.texas.gov/programs/unemployment-tax/new-texas-employer-information"
+        },
+        {
+          "name": "TWC — Unemployment Insurance Tax Rates",
+          "url": "https://www.twc.texas.gov/programs/unemployment-tax/tax-rates"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Social Security (employer share)",
+      "rateLabel": "6.2% up to the 2026 wage base of $184,500",
+      "rate": 0.062,
+      "threshold": null,
+      "cap": 184500,
+      "formula": "percent",
+      "agency": "IRS / Social Security Administration",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://www.twc.texas.gov/programs/unemployment-tax/new-texas-employer-information | https://www.twc.texas.gov/programs/unemployment-tax/tax-rates"
+    },
+    {
+      "jurisdiction": "Texas",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/texas-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "TWC — New Texas Employer Information",
+          "url": "https://www.twc.texas.gov/programs/unemployment-tax/new-texas-employer-information"
+        },
+        {
+          "name": "TWC — Unemployment Insurance Tax Rates",
+          "url": "https://www.twc.texas.gov/programs/unemployment-tax/tax-rates"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Medicare (employer share)",
+      "rateLabel": "1.45%, no wage limit",
+      "rate": 0.0145,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "IRS",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://www.twc.texas.gov/programs/unemployment-tax/new-texas-employer-information | https://www.twc.texas.gov/programs/unemployment-tax/tax-rates"
+    },
+    {
+      "jurisdiction": "Texas",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/texas-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "TWC — New Texas Employer Information",
+          "url": "https://www.twc.texas.gov/programs/unemployment-tax/new-texas-employer-information"
+        },
+        {
+          "name": "TWC — Unemployment Insurance Tax Rates",
+          "url": "https://www.twc.texas.gov/programs/unemployment-tax/tax-rates"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "FUTA (net of 5.4% credit)",
+      "rateLabel": "0.6% on the first $7,000 (6.0% less 5.4% credit)",
+      "rate": 0.006,
+      "threshold": null,
+      "cap": 7000,
+      "formula": "percent",
+      "agency": "IRS / US Department of Labor",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://www.twc.texas.gov/programs/unemployment-tax/new-texas-employer-information | https://www.twc.texas.gov/programs/unemployment-tax/tax-rates"
+    },
+    {
+      "jurisdiction": "Texas",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/texas-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "TWC — New Texas Employer Information",
+          "url": "https://www.twc.texas.gov/programs/unemployment-tax/new-texas-employer-information"
+        },
+        {
+          "name": "TWC — Unemployment Insurance Tax Rates",
+          "url": "https://www.twc.texas.gov/programs/unemployment-tax/tax-rates"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Texas state unemployment insurance (new-employer rate)",
+      "rateLabel": "2.70% entry-level rate for 2026, first $9,000",
+      "rate": 0.027,
+      "threshold": null,
+      "cap": 9000,
+      "formula": "percent",
+      "agency": "Texas Workforce Commission",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://www.twc.texas.gov/programs/unemployment-tax/new-texas-employer-information | https://www.twc.texas.gov/programs/unemployment-tax/tax-rates"
+    },
+    {
+      "jurisdiction": "United States (federal)",
+      "jurisdictionType": "federal",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Social Security (employer share)",
+      "rateLabel": "6.2% up to the 2026 wage base of $184,500",
+      "rate": 0.062,
+      "cap": 184500,
+      "formula": "percent",
+      "agency": "IRS / Social Security Administration",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15"
+    },
+    {
+      "jurisdiction": "United States (federal)",
+      "jurisdictionType": "federal",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Medicare (employer share)",
+      "rateLabel": "1.45%, no wage limit",
+      "rate": 0.0145,
+      "cap": null,
+      "formula": "percent",
+      "agency": "IRS",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15"
+    },
+    {
+      "jurisdiction": "United States (federal)",
+      "jurisdictionType": "federal",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-20",
+      "calculatorUrl": "https://hirecostindex.com/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "FUTA (net of 5.4% credit)",
+      "rateLabel": "0.6% on the first $7,000 (6.0% less 5.4% credit)",
+      "rate": 0.006,
+      "cap": 7000,
+      "formula": "percent",
+      "agency": "IRS / US Department of Labor",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15"
+    },
+    {
+      "jurisdiction": "Georgia",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-21",
+      "calculatorUrl": "https://hirecostindex.com/georgia-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "Georgia Department of Labor — Employers FAQs (new employer rate 2.70%; taxable wage base $9,500)",
+          "url": "https://dol.georgia.gov/faqs-employers/employers-faqs-unemployment-insurance"
+        },
+        {
+          "name": "Georgia Department of Labor — 2026 Employer Tax Rates Available Now",
+          "url": "https://dol.georgia.gov/blog-post/2025-12-23/2026-employer-tax-rates-available-now"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Social Security (employer share)",
+      "rateLabel": "6.2% up to the 2026 wage base of $184,500",
+      "rate": 0.062,
+      "threshold": null,
+      "cap": 184500,
+      "formula": "percent",
+      "agency": "IRS / Social Security Administration",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://dol.georgia.gov/faqs-employers/employers-faqs-unemployment-insurance | https://dol.georgia.gov/blog-post/2025-12-23/2026-employer-tax-rates-available-now"
+    },
+    {
+      "jurisdiction": "Georgia",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-21",
+      "calculatorUrl": "https://hirecostindex.com/georgia-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "Georgia Department of Labor — Employers FAQs (new employer rate 2.70%; taxable wage base $9,500)",
+          "url": "https://dol.georgia.gov/faqs-employers/employers-faqs-unemployment-insurance"
+        },
+        {
+          "name": "Georgia Department of Labor — 2026 Employer Tax Rates Available Now",
+          "url": "https://dol.georgia.gov/blog-post/2025-12-23/2026-employer-tax-rates-available-now"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Medicare (employer share)",
+      "rateLabel": "1.45%, no wage limit",
+      "rate": 0.0145,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "IRS",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://dol.georgia.gov/faqs-employers/employers-faqs-unemployment-insurance | https://dol.georgia.gov/blog-post/2025-12-23/2026-employer-tax-rates-available-now"
+    },
+    {
+      "jurisdiction": "Georgia",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-21",
+      "calculatorUrl": "https://hirecostindex.com/georgia-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "Georgia Department of Labor — Employers FAQs (new employer rate 2.70%; taxable wage base $9,500)",
+          "url": "https://dol.georgia.gov/faqs-employers/employers-faqs-unemployment-insurance"
+        },
+        {
+          "name": "Georgia Department of Labor — 2026 Employer Tax Rates Available Now",
+          "url": "https://dol.georgia.gov/blog-post/2025-12-23/2026-employer-tax-rates-available-now"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "FUTA (net of 5.4% credit)",
+      "rateLabel": "0.6% on the first $7,000 (6.0% less 5.4% credit)",
+      "rate": 0.006,
+      "threshold": null,
+      "cap": 7000,
+      "formula": "percent",
+      "agency": "IRS / US Department of Labor",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://dol.georgia.gov/faqs-employers/employers-faqs-unemployment-insurance | https://dol.georgia.gov/blog-post/2025-12-23/2026-employer-tax-rates-available-now"
+    },
+    {
+      "jurisdiction": "Georgia",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-21",
+      "calculatorUrl": "https://hirecostindex.com/georgia-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "Georgia Department of Labor — Employers FAQs (new employer rate 2.70%; taxable wage base $9,500)",
+          "url": "https://dol.georgia.gov/faqs-employers/employers-faqs-unemployment-insurance"
+        },
+        {
+          "name": "Georgia Department of Labor — 2026 Employer Tax Rates Available Now",
+          "url": "https://dol.georgia.gov/blog-post/2025-12-23/2026-employer-tax-rates-available-now"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Georgia state unemployment insurance (new-employer rate)",
+      "rateLabel": "2.70% new-employer rate, first $9,500",
+      "rate": 0.027,
+      "threshold": null,
+      "cap": 9500,
+      "formula": "percent",
+      "agency": "Georgia Department of Labor",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://dol.georgia.gov/faqs-employers/employers-faqs-unemployment-insurance | https://dol.georgia.gov/blog-post/2025-12-23/2026-employer-tax-rates-available-now"
+    },
+    {
+      "jurisdiction": "Illinois",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-21",
+      "calculatorUrl": "https://hirecostindex.com/illinois-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "IDES — EA-50 (2026): Employers' Contribution Rates for 2026 (entry rate 3.350%; wage base $14,250)",
+          "url": "https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/EA-50_2026.pdf"
+        },
+        {
+          "name": "IDES — Annual Employer Contribution Tax Rates",
+          "url": "https://ides.illinois.gov/employer-resources/taxes-reporting/rates.html"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Social Security (employer share)",
+      "rateLabel": "6.2% up to the 2026 wage base of $184,500",
+      "rate": 0.062,
+      "threshold": null,
+      "cap": 184500,
+      "formula": "percent",
+      "agency": "IRS / Social Security Administration",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/EA-50_2026.pdf | https://ides.illinois.gov/employer-resources/taxes-reporting/rates.html"
+    },
+    {
+      "jurisdiction": "Illinois",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-21",
+      "calculatorUrl": "https://hirecostindex.com/illinois-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "IDES — EA-50 (2026): Employers' Contribution Rates for 2026 (entry rate 3.350%; wage base $14,250)",
+          "url": "https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/EA-50_2026.pdf"
+        },
+        {
+          "name": "IDES — Annual Employer Contribution Tax Rates",
+          "url": "https://ides.illinois.gov/employer-resources/taxes-reporting/rates.html"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Medicare (employer share)",
+      "rateLabel": "1.45%, no wage limit",
+      "rate": 0.0145,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "IRS",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/EA-50_2026.pdf | https://ides.illinois.gov/employer-resources/taxes-reporting/rates.html"
+    },
+    {
+      "jurisdiction": "Illinois",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-21",
+      "calculatorUrl": "https://hirecostindex.com/illinois-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "IDES — EA-50 (2026): Employers' Contribution Rates for 2026 (entry rate 3.350%; wage base $14,250)",
+          "url": "https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/EA-50_2026.pdf"
+        },
+        {
+          "name": "IDES — Annual Employer Contribution Tax Rates",
+          "url": "https://ides.illinois.gov/employer-resources/taxes-reporting/rates.html"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "FUTA (net of 5.4% credit)",
+      "rateLabel": "0.6% on the first $7,000 (6.0% less 5.4% credit)",
+      "rate": 0.006,
+      "threshold": null,
+      "cap": 7000,
+      "formula": "percent",
+      "agency": "IRS / US Department of Labor",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/EA-50_2026.pdf | https://ides.illinois.gov/employer-resources/taxes-reporting/rates.html"
+    },
+    {
+      "jurisdiction": "Illinois",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-21",
+      "calculatorUrl": "https://hirecostindex.com/illinois-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "IDES — EA-50 (2026): Employers' Contribution Rates for 2026 (entry rate 3.350%; wage base $14,250)",
+          "url": "https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/EA-50_2026.pdf"
+        },
+        {
+          "name": "IDES — Annual Employer Contribution Tax Rates",
+          "url": "https://ides.illinois.gov/employer-resources/taxes-reporting/rates.html"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Illinois state unemployment insurance (new-employer rate)",
+      "rateLabel": "3.350% standard entry rate for 2026, first $14,250",
+      "rate": 0.0335,
+      "threshold": null,
+      "cap": 14250,
+      "formula": "percent",
+      "agency": "Illinois Department of Employment Security",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/EA-50_2026.pdf | https://ides.illinois.gov/employer-resources/taxes-reporting/rates.html"
+    },
+    {
+      "jurisdiction": "North Carolina",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-21",
+      "calculatorUrl": "https://hirecostindex.com/north-carolina-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "NC Division of Employment Security — Employer Tax FAQs (2026 new employer rate 1.000%; wage base $34,200)",
+          "url": "https://www.des.nc.gov/need-help/faqs/employer-tax-faqs"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Social Security (employer share)",
+      "rateLabel": "6.2% up to the 2026 wage base of $184,500",
+      "rate": 0.062,
+      "threshold": null,
+      "cap": 184500,
+      "formula": "percent",
+      "agency": "IRS / Social Security Administration",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://www.des.nc.gov/need-help/faqs/employer-tax-faqs"
+    },
+    {
+      "jurisdiction": "North Carolina",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-21",
+      "calculatorUrl": "https://hirecostindex.com/north-carolina-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "NC Division of Employment Security — Employer Tax FAQs (2026 new employer rate 1.000%; wage base $34,200)",
+          "url": "https://www.des.nc.gov/need-help/faqs/employer-tax-faqs"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "Medicare (employer share)",
+      "rateLabel": "1.45%, no wage limit",
+      "rate": 0.0145,
+      "threshold": null,
+      "cap": null,
+      "formula": "percent",
+      "agency": "IRS",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://www.des.nc.gov/need-help/faqs/employer-tax-faqs"
+    },
+    {
+      "jurisdiction": "North Carolina",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-21",
+      "calculatorUrl": "https://hirecostindex.com/north-carolina-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "NC Division of Employment Security — Employer Tax FAQs (2026 new employer rate 1.000%; wage base $34,200)",
+          "url": "https://www.des.nc.gov/need-help/faqs/employer-tax-faqs"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "FUTA (net of 5.4% credit)",
+      "rateLabel": "0.6% on the first $7,000 (6.0% less 5.4% credit)",
+      "rate": 0.006,
+      "threshold": null,
+      "cap": 7000,
+      "formula": "percent",
+      "agency": "IRS / US Department of Labor",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://www.des.nc.gov/need-help/faqs/employer-tax-faqs"
+    },
+    {
+      "jurisdiction": "North Carolina",
+      "jurisdictionType": "US state",
+      "currency": "USD",
+      "effectivePeriod": "2026",
+      "lastVerifiedDate": "2026-12-21",
+      "calculatorUrl": "https://hirecostindex.com/north-carolina-payroll-tax-calculator/",
+      "sources": [
+        {
+          "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+          "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+        },
+        {
+          "name": "IRS — Topic no. 759, FUTA",
+          "url": "https://www.irs.gov/taxtopics/tc759"
+        },
+        {
+          "name": "IRS — Publication 15 (Employer's Tax Guide)",
+          "url": "https://www.irs.gov/publications/p15"
+        },
+        {
+          "name": "NC Division of Employment Security — Employer Tax FAQs (2026 new employer rate 1.000%; wage base $34,200)",
+          "url": "https://www.des.nc.gov/need-help/faqs/employer-tax-faqs"
+        }
+      ],
+      "itemType": "employer contribution",
+      "item": "North Carolina state unemployment insurance (new-employer rate)",
+      "rateLabel": "1.000% standard beginning rate for 2026, first $34,200",
+      "rate": 0.01,
+      "threshold": null,
+      "cap": 34200,
+      "formula": "percent",
+      "agency": "North Carolina Division of Employment Security",
+      "note": "",
+      "sourceUrls": "https://www.ssa.gov/news/en/cola/factsheets/2026.html | https://www.irs.gov/taxtopics/tc759 | https://www.irs.gov/publications/p15 | https://www.des.nc.gov/need-help/faqs/employer-tax-faqs"
+    }
+  ]
+}

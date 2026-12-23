@@ -1,0 +1,56 @@
+{
+  "slug": "us-federal",
+  "name": "United States \u2014 federal employer payroll taxes",
+  "effectiveYear": "2026",
+  "lastVerifiedDate": "2026-12-20",
+  "contributions": [
+    {
+      "id": "ss",
+      "name": "Social Security (employer share)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.062,
+        "cap": 184500
+      },
+      "rateLabel": "6.2% up to the 2026 wage base of $184,500",
+      "agency": "IRS / Social Security Administration"
+    },
+    {
+      "id": "medicare",
+      "name": "Medicare (employer share)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.0145
+      },
+      "rateLabel": "1.45%, no wage limit",
+      "agency": "IRS"
+    },
+    {
+      "id": "futa",
+      "name": "FUTA (net of 5.4% credit)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.006,
+        "cap": 7000
+      },
+      "rateLabel": "0.6% on the first $7,000 (6.0% less 5.4% credit)",
+      "agency": "IRS / US Department of Labor"
+    }
+  ],
+  "sources": [
+    {
+      "name": "SSA \u2014 2026 Cost-of-Living Adjustment Fact Sheet",
+      "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html",
+      "note": "2026 Social Security wage base $184,500; OASDI 6.2%; Medicare 1.45%"
+    },
+    {
+      "name": "IRS \u2014 Topic no. 759, FUTA",
+      "url": "https://www.irs.gov/taxtopics/tc759",
+      "note": "6.0% on first $7,000; credit up to 5.4%"
+    },
+    {
+      "name": "IRS \u2014 Publication 15 (Employer's Tax Guide)",
+      "url": "https://www.irs.gov/publications/p15"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "uk",
+  "type": "country",
+  "name": "United Kingdom",
+  "adjective": "UK",
+  "currency": "GBP",
+  "locale": "en-GB",
+  "effectiveYear": "2026/27 tax year (6 Apr 2026 – 5 Apr 2027)",
+  "lastVerifiedDate": "2026-12-20",
+  "defaultSalary": 45000,
+  "salaryMin": 10000,
+  "salaryMax": 250000,
+  "salaryStep": 500,
+  "summary": "UK employers pay secondary Class 1 National Insurance at 15% on earnings above the £5,000 Secondary Threshold, plus at least 3% of qualifying earnings into a workplace pension under automatic enrolment.",
+  "contributions": [
+    {
+      "id": "nic",
+      "name": "Employer (secondary) Class 1 National Insurance",
+      "formula": "percentAboveThreshold",
+      "params": {
+        "rate": 0.15,
+        "threshold": 5000
+      },
+      "rateLabel": "15% above £5,000/yr Secondary Threshold",
+      "agency": "HM Revenue & Customs (HMRC)"
+    },
+    {
+      "id": "pension",
+      "name": "Workplace pension — statutory minimum employer contribution",
+      "formula": "percentIfAbove",
+      "params": {
+        "rate": 0.03,
+        "threshold": 6240,
+        "cap": 50270,
+        "eligibilityAbove": 10000
+      },
+      "rateLabel": "3% of qualifying earnings (£6,240–£50,270); applies if earnings exceed the £10,000 auto-enrolment trigger",
+      "agency": "The Pensions Regulator / DWP"
+    }
+  ],
+  "mandatoryExtras": [],
+  "notes": [
+    "Employment Allowance lets eligible employers reduce their employer NIC bill by up to £10,500 for 2026/27; it is not applied in this calculator because eligibility depends on the employer.",
+    "The Apprenticeship Levy (0.5% of pay bill, £15,000 allowance) applies only to employers with an annual pay bill over £3 million and is excluded.",
+    "Employer NIC is £0 for employees under 21 and apprentices under 25 on earnings up to £50,270; the calculator assumes a standard category A employee aged 21+.",
+    "Some pension schemes calculate contributions on full basic pay rather than qualifying earnings; 3% of qualifying earnings is the statutory minimum."
+  ],
+  "sources": [
+    {
+      "name": "GOV.UK — Rates and thresholds for employers 2026 to 2027",
+      "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+      "note": "Employer NIC 15%, Secondary Threshold £5,000, Employment Allowance £10,500, Apprenticeship Levy"
+    },
+    {
+      "name": "GOV.UK — Workplace pensions: what you, your employer and the government pay",
+      "url": "https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay",
+      "note": "Minimum employer contribution 3%"
+    },
+    {
+      "name": "GOV.UK — Review of the AE earnings trigger and qualifying earnings band for 2026/27",
+      "url": "https://www.gov.uk/government/publications/review-of-the-automatic-enrolment-earnings-trigger-and-qualifying-earnings-band-for-202627",
+      "note": "Trigger £10,000, LEL £6,240, UEL £50,270"
+    }
+  ]
+}

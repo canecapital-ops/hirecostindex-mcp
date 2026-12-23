@@ -1,0 +1,103 @@
+{
+  "slug": "delaware",
+  "type": "state",
+  "name": "Delaware",
+  "adjective": "Delaware",
+  "currency": "USD",
+  "locale": "en-US",
+  "effectiveYear": "2026",
+  "lastVerifiedDate": "2026-12-20",
+  "defaultSalary": 75000,
+  "salaryMin": 20000,
+  "salaryMax": 400000,
+  "salaryStep": 1000,
+  "summary": "Delaware employers pay federal Social Security (6.2% up to $184,500), Medicare (1.45%), FUTA (0.6% on the first $7,000) and Delaware state unemployment insurance at the new-employer rate.",
+  "suta": {
+    "newEmployerRate": 0.01,
+    "wageBase": 14500
+  },
+  "stateContributions": [
+    {
+      "id": "suta",
+      "name": "Delaware state unemployment insurance (new-employer rate)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.01,
+        "cap": 14500
+      },
+      "rateLabel": "1.0% new-employer rate for 2026, first $14,500",
+      "agency": "Delaware Department of Labor"
+    }
+  ],
+  "notes": [
+    "Delaware's 2026 new employer rate is 1.0% (down from 1.2% in 2025) on a taxable wage base of $14,500.",
+    "Experienced employer rates range from 0.3% to 5.4% in 2026."
+  ],
+  "sources": [
+    {
+      "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+      "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html",
+      "note": "2026 Social Security wage base $184,500; OASDI 6.2%; Medicare 1.45%"
+    },
+    {
+      "name": "IRS — Topic no. 759, FUTA",
+      "url": "https://www.irs.gov/taxtopics/tc759",
+      "note": "6.0% on first $7,000; credit up to 5.4%"
+    },
+    {
+      "name": "IRS — Publication 15 (Employer's Tax Guide)",
+      "url": "https://www.irs.gov/publications/p15"
+    },
+    {
+      "name": "Delaware DOL — Employer Services",
+      "url": "https://labor.delaware.gov/divisions/unemployment-insurance/employer-services/",
+      "note": "2026 new employer rate 1.0%, wage base $14,500"
+    }
+  ],
+  "mandatoryExtras": [],
+  "contributions": [
+    {
+      "id": "ss",
+      "name": "Social Security (employer share)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.062,
+        "cap": 184500
+      },
+      "rateLabel": "6.2% up to the 2026 wage base of $184,500",
+      "agency": "IRS / Social Security Administration"
+    },
+    {
+      "id": "medicare",
+      "name": "Medicare (employer share)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.0145
+      },
+      "rateLabel": "1.45%, no wage limit",
+      "agency": "IRS"
+    },
+    {
+      "id": "futa",
+      "name": "FUTA (net of 5.4% credit)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.006,
+        "cap": 7000
+      },
+      "rateLabel": "0.6% on the first $7,000 (6.0% less 5.4% credit)",
+      "agency": "IRS / US Department of Labor"
+    },
+    {
+      "id": "suta",
+      "name": "Delaware state unemployment insurance (new-employer rate)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.01,
+        "cap": 14500
+      },
+      "rateLabel": "1.0% new-employer rate for 2026, first $14,500",
+      "agency": "Delaware Department of Labor"
+    }
+  ]
+}

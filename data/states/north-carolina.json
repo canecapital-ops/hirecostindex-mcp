@@ -1,0 +1,103 @@
+{
+  "slug": "north-carolina",
+  "type": "state",
+  "name": "North Carolina",
+  "adjective": "North Carolina",
+  "currency": "USD",
+  "locale": "en-US",
+  "effectiveYear": "2026",
+  "lastVerifiedDate": "2026-12-21",
+  "defaultSalary": 75000,
+  "salaryMin": 20000,
+  "salaryMax": 400000,
+  "salaryStep": 1000,
+  "summary": "North Carolina employers pay federal Social Security (6.2% up to $184,500), Medicare (1.45%), FUTA (0.6% on the first $7,000) and North Carolina state unemployment insurance at the new-employer rate of 1.00% on the first $34,200.",
+  "suta": {
+    "newEmployerRate": 0.01,
+    "wageBase": 34200
+  },
+  "stateContributions": [
+    {
+      "id": "suta",
+      "name": "North Carolina state unemployment insurance (new-employer rate)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.01,
+        "cap": 34200
+      },
+      "rateLabel": "1.000% standard beginning rate for 2026, first $34,200",
+      "agency": "North Carolina Division of Employment Security"
+    }
+  ],
+  "notes": [
+    "NC DES Employer Tax FAQs: the standard beginning tax rate for new employers is 1.000% for 2026.",
+    "The North Carolina taxable wage base for 2026 is $34,200 per employee.",
+    "North Carolina has no separate state unemployment surcharge modeled here; income tax withholding is not an employer cost and is excluded."
+  ],
+  "sources": [
+    {
+      "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+      "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html",
+      "note": "2026 Social Security wage base $184,500; OASDI 6.2%; Medicare 1.45%"
+    },
+    {
+      "name": "IRS — Topic no. 759, FUTA",
+      "url": "https://www.irs.gov/taxtopics/tc759",
+      "note": "6.0% on first $7,000; credit up to 5.4%"
+    },
+    {
+      "name": "IRS — Publication 15 (Employer's Tax Guide)",
+      "url": "https://www.irs.gov/publications/p15"
+    },
+    {
+      "name": "NC Division of Employment Security — Employer Tax FAQs (2026 new employer rate 1.000%; wage base $34,200)",
+      "url": "https://www.des.nc.gov/need-help/faqs/employer-tax-faqs"
+    }
+  ],
+  "mandatoryExtras": [],
+  "contributions": [
+    {
+      "id": "ss",
+      "name": "Social Security (employer share)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.062,
+        "cap": 184500
+      },
+      "rateLabel": "6.2% up to the 2026 wage base of $184,500",
+      "agency": "IRS / Social Security Administration"
+    },
+    {
+      "id": "medicare",
+      "name": "Medicare (employer share)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.0145
+      },
+      "rateLabel": "1.45%, no wage limit",
+      "agency": "IRS"
+    },
+    {
+      "id": "futa",
+      "name": "FUTA (net of 5.4% credit)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.006,
+        "cap": 7000
+      },
+      "rateLabel": "0.6% on the first $7,000 (6.0% less 5.4% credit)",
+      "agency": "IRS / US Department of Labor"
+    },
+    {
+      "id": "suta",
+      "name": "North Carolina state unemployment insurance (new-employer rate)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.01,
+        "cap": 34200
+      },
+      "rateLabel": "1.000% standard beginning rate for 2026, first $34,200",
+      "agency": "North Carolina Division of Employment Security"
+    }
+  ]
+}

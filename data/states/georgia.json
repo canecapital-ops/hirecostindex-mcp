@@ -1,0 +1,107 @@
+{
+  "slug": "georgia",
+  "type": "state",
+  "name": "Georgia",
+  "adjective": "Georgia",
+  "currency": "USD",
+  "locale": "en-US",
+  "effectiveYear": "2026",
+  "lastVerifiedDate": "2026-12-21",
+  "defaultSalary": 75000,
+  "salaryMin": 20000,
+  "salaryMax": 400000,
+  "salaryStep": 1000,
+  "summary": "Georgia employers pay federal Social Security (6.2% up to $184,500), Medicare (1.45%), FUTA (0.6% on the first $7,000) and Georgia state unemployment insurance at the new-employer rate of 2.70% on the first $9,500.",
+  "suta": {
+    "newEmployerRate": 0.027,
+    "wageBase": 9500
+  },
+  "stateContributions": [
+    {
+      "id": "suta",
+      "name": "Georgia state unemployment insurance (new-employer rate)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.027,
+        "cap": 9500
+      },
+      "rateLabel": "2.70% new-employer rate, first $9,500",
+      "agency": "Georgia Department of Labor"
+    }
+  ],
+  "notes": [
+    "The Georgia Department of Labor assigns new or newly covered employers a total tax rate of 2.70% until they become eligible for an experience-based rate.",
+    "Georgia's taxable wage base is $9,500 per employee (effective January 1, 2013, under 2012 HB 347).",
+    "Georgia has a flat state income tax on employees; income tax withholding is not an employer cost and is excluded."
+  ],
+  "sources": [
+    {
+      "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+      "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html",
+      "note": "2026 Social Security wage base $184,500; OASDI 6.2%; Medicare 1.45%"
+    },
+    {
+      "name": "IRS — Topic no. 759, FUTA",
+      "url": "https://www.irs.gov/taxtopics/tc759",
+      "note": "6.0% on first $7,000; credit up to 5.4%"
+    },
+    {
+      "name": "IRS — Publication 15 (Employer's Tax Guide)",
+      "url": "https://www.irs.gov/publications/p15"
+    },
+    {
+      "name": "Georgia Department of Labor — Employers FAQs (new employer rate 2.70%; taxable wage base $9,500)",
+      "url": "https://dol.georgia.gov/faqs-employers/employers-faqs-unemployment-insurance"
+    },
+    {
+      "name": "Georgia Department of Labor — 2026 Employer Tax Rates Available Now",
+      "url": "https://dol.georgia.gov/blog-post/2025-12-23/2026-employer-tax-rates-available-now"
+    }
+  ],
+  "mandatoryExtras": [],
+  "contributions": [
+    {
+      "id": "ss",
+      "name": "Social Security (employer share)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.062,
+        "cap": 184500
+      },
+      "rateLabel": "6.2% up to the 2026 wage base of $184,500",
+      "agency": "IRS / Social Security Administration"
+    },
+    {
+      "id": "medicare",
+      "name": "Medicare (employer share)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.0145
+      },
+      "rateLabel": "1.45%, no wage limit",
+      "agency": "IRS"
+    },
+    {
+      "id": "futa",
+      "name": "FUTA (net of 5.4% credit)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.006,
+        "cap": 7000
+      },
+      "rateLabel": "0.6% on the first $7,000 (6.0% less 5.4% credit)",
+      "agency": "IRS / US Department of Labor"
+    },
+    {
+      "id": "suta",
+      "name": "Georgia state unemployment insurance (new-employer rate)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.027,
+        "cap": 9500
+      },
+      "rateLabel": "2.70% new-employer rate, first $9,500",
+      "agency": "Georgia Department of Labor"
+    }
+  ]
+}

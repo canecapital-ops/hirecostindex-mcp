@@ -1,0 +1,107 @@
+{
+  "slug": "illinois",
+  "type": "state",
+  "name": "Illinois",
+  "adjective": "Illinois",
+  "currency": "USD",
+  "locale": "en-US",
+  "effectiveYear": "2026",
+  "lastVerifiedDate": "2026-12-21",
+  "defaultSalary": 75000,
+  "salaryMin": 20000,
+  "salaryMax": 400000,
+  "salaryStep": 1000,
+  "summary": "Illinois employers pay federal Social Security (6.2% up to $184,500), Medicare (1.45%), FUTA (0.6% on the first $7,000) and Illinois state unemployment insurance at the new-employer rate of 3.35% on the first $14,250.",
+  "suta": {
+    "newEmployerRate": 0.0335,
+    "wageBase": 14250
+  },
+  "stateContributions": [
+    {
+      "id": "suta",
+      "name": "Illinois state unemployment insurance (new-employer rate)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.0335,
+        "cap": 14250
+      },
+      "rateLabel": "3.350% standard entry rate for 2026, first $14,250",
+      "agency": "Illinois Department of Employment Security"
+    }
+  ],
+  "notes": [
+    "IDES EA-50 (2026): most employers who became liable on or after January 1, 2024 pay the entry rate of 3.350%, which includes the 0.550% Fund Building Rate in effect for 2026.",
+    "New employers in Administrative Support & Waste Management (NAICS sector 56) pay a higher entry rate of 3.450%.",
+    "Only the first $14,250 of wages paid to a worker in calendar year 2026 are subject to Illinois contributions."
+  ],
+  "sources": [
+    {
+      "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+      "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html",
+      "note": "2026 Social Security wage base $184,500; OASDI 6.2%; Medicare 1.45%"
+    },
+    {
+      "name": "IRS — Topic no. 759, FUTA",
+      "url": "https://www.irs.gov/taxtopics/tc759",
+      "note": "6.0% on first $7,000; credit up to 5.4%"
+    },
+    {
+      "name": "IRS — Publication 15 (Employer's Tax Guide)",
+      "url": "https://www.irs.gov/publications/p15"
+    },
+    {
+      "name": "IDES — EA-50 (2026): Employers' Contribution Rates for 2026 (entry rate 3.350%; wage base $14,250)",
+      "url": "https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/EA-50_2026.pdf"
+    },
+    {
+      "name": "IDES — Annual Employer Contribution Tax Rates",
+      "url": "https://ides.illinois.gov/employer-resources/taxes-reporting/rates.html"
+    }
+  ],
+  "mandatoryExtras": [],
+  "contributions": [
+    {
+      "id": "ss",
+      "name": "Social Security (employer share)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.062,
+        "cap": 184500
+      },
+      "rateLabel": "6.2% up to the 2026 wage base of $184,500",
+      "agency": "IRS / Social Security Administration"
+    },
+    {
+      "id": "medicare",
+      "name": "Medicare (employer share)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.0145
+      },
+      "rateLabel": "1.45%, no wage limit",
+      "agency": "IRS"
+    },
+    {
+      "id": "futa",
+      "name": "FUTA (net of 5.4% credit)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.006,
+        "cap": 7000
+      },
+      "rateLabel": "0.6% on the first $7,000 (6.0% less 5.4% credit)",
+      "agency": "IRS / US Department of Labor"
+    },
+    {
+      "id": "suta",
+      "name": "Illinois state unemployment insurance (new-employer rate)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.0335,
+        "cap": 14250
+      },
+      "rateLabel": "3.350% standard entry rate for 2026, first $14,250",
+      "agency": "Illinois Department of Employment Security"
+    }
+  ]
+}

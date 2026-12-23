@@ -1,0 +1,184 @@
+{
+  "slug": "mexico",
+  "type": "country",
+  "name": "Mexico",
+  "adjective": "Mexican",
+  "currency": "MXN",
+  "locale": "es-MX",
+  "effectiveYear": "2026 (UMA from 1 Feb 2026; cesantía y vejez 2026 column)",
+  "lastVerifiedDate": "2026-12-20",
+  "engine": "mexico",
+  "defaultSalary": 360000,
+  "salaryMin": 114990,
+  "salaryMax": 2000000,
+  "salaryStep": 5000,
+  "summary": "Mexican employers pay IMSS contributions (work risk, sickness and maternity, disability and life, childcare, retirement, unemployment and old age), 5% INFONAVIT housing, and must pay aguinaldo (15 days) and a 25% vacation premium.",
+  "mexicoParams": {
+    "umaDaily": 117.31,
+    "minWageDaily": 315.04,
+    "sbcCapUMA": 25,
+    "aguinaldoDays": 15,
+    "vacationDaysYear1": 12,
+    "vacationPremium": 0.25,
+    "rtClassI": 0.0054355,
+    "eymFixedUMA": 0.204,
+    "eymExcess": 0.011,
+    "eymCash": 0.007,
+    "gmp": 0.0105,
+    "iv": 0.0175,
+    "guarderias": 0.01,
+    "retiro": 0.02,
+    "infonavit": 0.05,
+    "cyvBrackets": [
+      {
+        "label": "1.00 SM",
+        "maxUMA": null,
+        "rate": 0.0315
+      },
+      {
+        "label": "1.01 SM a 1.50 UMA",
+        "maxUMA": 1.5,
+        "rate": 0.03676
+      },
+      {
+        "label": "1.51 a 2.00 UMA",
+        "maxUMA": 2.0,
+        "rate": 0.04851
+      },
+      {
+        "label": "2.01 a 2.50 UMA",
+        "maxUMA": 2.5,
+        "rate": 0.05556
+      },
+      {
+        "label": "2.51 a 3.00 UMA",
+        "maxUMA": 3.0,
+        "rate": 0.06026
+      },
+      {
+        "label": "3.01 a 3.50 UMA",
+        "maxUMA": 3.5,
+        "rate": 0.06361
+      },
+      {
+        "label": "3.51 a 4.00 UMA",
+        "maxUMA": 4.0,
+        "rate": 0.06613
+      },
+      {
+        "label": "4.01 UMA en adelante",
+        "maxUMA": null,
+        "rate": 0.07513
+      }
+    ]
+  },
+  "contributions": [
+    {
+      "id": "rt",
+      "name": "Riesgos de trabajo (Clase I)",
+      "rateLabel": "0.54355% of SBC (Class I prima media; higher classes 1.13%–7.59%)",
+      "agency": "IMSS"
+    },
+    {
+      "id": "eym_fija",
+      "name": "Enfermedades y maternidad — cuota fija",
+      "rateLabel": "20.40% of daily UMA",
+      "agency": "IMSS"
+    },
+    {
+      "id": "eym_exc",
+      "name": "Enfermedades y maternidad — excedente",
+      "rateLabel": "1.10% of SBC above 3 UMA",
+      "agency": "IMSS"
+    },
+    {
+      "id": "eym_dinero",
+      "name": "Enfermedades y maternidad — prestaciones en dinero",
+      "rateLabel": "0.70% of SBC",
+      "agency": "IMSS"
+    },
+    {
+      "id": "gmp",
+      "name": "Gastos médicos de pensionados",
+      "rateLabel": "1.05% of SBC",
+      "agency": "IMSS"
+    },
+    {
+      "id": "iv",
+      "name": "Invalidez y vida",
+      "rateLabel": "1.75% of SBC",
+      "agency": "IMSS"
+    },
+    {
+      "id": "guarderias",
+      "name": "Guarderías y prestaciones sociales",
+      "rateLabel": "1.00% of SBC",
+      "agency": "IMSS"
+    },
+    {
+      "id": "retiro",
+      "name": "Retiro",
+      "rateLabel": "2.00% of SBC",
+      "agency": "IMSS"
+    },
+    {
+      "id": "cyv",
+      "name": "Cesantía en edad avanzada y vejez",
+      "rateLabel": "3.150%–7.513% of SBC by UMA bracket (2026)",
+      "agency": "IMSS"
+    },
+    {
+      "id": "infonavit",
+      "name": "INFONAVIT",
+      "rateLabel": "5.00% of SBC",
+      "agency": "INFONAVIT"
+    }
+  ],
+  "mandatoryExtras": [
+    {
+      "id": "aguinaldo",
+      "name": "Aguinaldo (Christmas bonus)",
+      "fractionOfAnnualSalary": 0.0410958904,
+      "note": "At least 15 days' salary (LFT art. 87) = 15/365 of annual salary."
+    },
+    {
+      "id": "prima_vacacional",
+      "name": "Prima vacacional (vacation premium)",
+      "fractionOfAnnualSalary": 0.0082191781,
+      "note": "At least 25% of vacation pay; 12 vacation days in year one (LFT arts. 76, 80) = 3/365."
+    }
+  ],
+  "notes": [
+    "Enter annual gross salary (12 × monthly salary), excluding aguinaldo. The salario base de cotización (SBC) integrates aguinaldo and vacation premium, is floored at the 2026 general minimum wage (MX$315.04/day) and capped at 25 UMA (MX$2,932.75/day from 1 Feb 2026).",
+    "Uses the UMA of MX$117.31 in force from 1 Feb 2026 (January 2026 used the 2025 UMA).",
+    "Work-risk premium assumes Class I (lowest risk) at the average premium for newly registered employers; actual premiums depend on activity and claims history.",
+    "State payroll tax (impuesto sobre nóminas, typically ~3–4%) varies by state and is excluded. PTU profit sharing is excluded."
+  ],
+  "sources": [
+    {
+      "name": "Ley del Seguro Social (Cámara de Diputados, última reforma DOF 15-01-2026)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+      "note": "Arts. 25, 28, 73, 106–107, 147, 168, 211; Décimo Noveno transitorio (1995); 2020 reform transitorio table, 2026 column"
+    },
+    {
+      "name": "INEGI — UMA 2026",
+      "url": "https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf",
+      "note": "Daily UMA MX$117.31 from 1 Feb 2026"
+    },
+    {
+      "name": "CONASAMI — Incremento a los salarios mínimos para 2026",
+      "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026?idiom=es",
+      "note": "General minimum wage MX$315.04/day"
+    },
+    {
+      "name": "INFONAVIT — Preguntas frecuentes para patrones",
+      "url": "https://portalmx.infonavit.org.mx/wps/portal/infonavitmx/mx2/patrones/centro_ayuda/preguntas_frecuentes/home_patrones",
+      "note": "Employer contribution 5%"
+    },
+    {
+      "name": "Ley Federal del Trabajo (Cámara de Diputados)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "note": "Arts. 76, 80, 87"
+    }
+  ]
+}

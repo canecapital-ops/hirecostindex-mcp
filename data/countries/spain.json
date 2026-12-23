@@ -1,0 +1,125 @@
+{
+  "slug": "spain",
+  "type": "country",
+  "name": "Spain",
+  "adjective": "Spanish",
+  "currency": "EUR",
+  "locale": "es-ES",
+  "effectiveYear": "2026 (Orden PJC/297/2026)",
+  "lastVerifiedDate": "2026-12-20",
+  "defaultSalary": 35000,
+  "salaryMin": 17094,
+  "salaryMax": 150000,
+  "salaryStep": 500,
+  "summary": "Spanish employers pay 23.60% for common contingencies, 5.50% unemployment (indefinite contracts), 0.20% FOGASA, 0.60% vocational training, 0.75% MEI and work-accident premiums, up to the 2026 maximum base of €5,101.20/month, plus a solidarity contribution above it.",
+  "contributions": [
+    {
+      "id": "cc",
+      "name": "Common contingencies (contingencias comunes) — employer",
+      "formula": "percent",
+      "params": {
+        "rate": 0.236,
+        "cap": 61214.4
+      },
+      "rateLabel": "23.60%, up to €61,214.40/yr",
+      "agency": "Seguridad Social / TGSS"
+    },
+    {
+      "id": "desempleo",
+      "name": "Unemployment (desempleo) — employer, indefinite contract",
+      "formula": "percent",
+      "params": {
+        "rate": 0.055,
+        "cap": 61214.4
+      },
+      "rateLabel": "5.50% (6.70% for fixed-term contracts)",
+      "agency": "Seguridad Social / TGSS"
+    },
+    {
+      "id": "fogasa",
+      "name": "Wage Guarantee Fund (FOGASA)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.002,
+        "cap": 61214.4
+      },
+      "rateLabel": "0.20%",
+      "agency": "FOGASA"
+    },
+    {
+      "id": "fp",
+      "name": "Vocational training (formación profesional) — employer",
+      "formula": "percent",
+      "params": {
+        "rate": 0.006,
+        "cap": 61214.4
+      },
+      "rateLabel": "0.60%",
+      "agency": "Seguridad Social / TGSS"
+    },
+    {
+      "id": "mei",
+      "name": "Intergenerational equity mechanism (MEI) — employer",
+      "formula": "percent",
+      "params": {
+        "rate": 0.0075,
+        "cap": 61214.4
+      },
+      "rateLabel": "0.75% (of 0.90% total)",
+      "agency": "Seguridad Social / TGSS"
+    },
+    {
+      "id": "at",
+      "name": "Work accidents & occupational disease (AT/EP) — office work rate",
+      "formula": "percent",
+      "params": {
+        "rate": 0.015,
+        "cap": 61214.4
+      },
+      "rateLabel": "1.50% for office work (CNAE 62 IT, 69 legal/accounting); varies by activity",
+      "agency": "Seguridad Social / TGSS"
+    },
+    {
+      "id": "solidaridad",
+      "name": "Additional solidarity contribution — employer share above maximum base",
+      "formula": "spainSolidarity",
+      "params": {
+        "annualBase": 61214.4,
+        "annualTiers": [
+          {
+            "upTo": 67335.84,
+            "rate": 0.0096
+          },
+          {
+            "upTo": 91821.6,
+            "rate": 0.0104
+          },
+          {
+            "upTo": null,
+            "rate": 0.0122
+          }
+        ]
+      },
+      "rateLabel": "0.96% / 1.04% / 1.22% employer on pay above €61,214.40/yr",
+      "agency": "Seguridad Social / TGSS"
+    }
+  ],
+  "mandatoryExtras": [],
+  "notes": [
+    "Spanish salaries are often paid in 14 payments (two extra payments); enter the total annual gross salary including extra payments, which is also the contribution base.",
+    "The solidarity contribution applies to remuneration above the maximum base: employer 0.96% on the portion €61,214.40–€67,335.84/yr, 1.04% on €67,335.84–€91,821.60/yr, and 1.22% above €91,821.60/yr (monthly thresholds × 12).",
+    "AT/EP premium depends on the CNAE activity; 1.50% (office/IT/professional services) is used as the default."
+  ],
+  "sources": [
+    {
+      "name": "BOE — Orden PJC/297/2026, cotización 2026",
+      "url": "https://www.boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf",
+      "note": "Rates, MEI 0.75% employer, maximum base €5,101.20/month, solidarity brackets"
+    },
+    {
+      "name": "BOE — Ley General de la Seguridad Social, DA 61ª tarifa de primas AT/EP 2026",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "note": "Office work 1.50%"
+    }
+  ]
+}

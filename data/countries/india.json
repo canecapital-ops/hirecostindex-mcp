@@ -1,0 +1,96 @@
+{
+  "slug": "india",
+  "type": "country",
+  "name": "India",
+  "adjective": "Indian",
+  "currency": "INR",
+  "locale": "en-IN",
+  "effectiveYear": "2026 (EPF wage ceiling ₹25,000/month from 17 Sep 2026)",
+  "lastVerifiedDate": "2026-12-20",
+  "defaultSalary": 1200000,
+  "salaryMin": 180000,
+  "salaryMax": 6000000,
+  "salaryStep": 10000,
+  "summary": "Indian employers contribute 12% of PF wages to EPF/EPS plus EDLI (0.5%) and EPF admin charges (0.5%), capped at the statutory wage ceiling of ₹25,000/month since 17 Sep 2026, and 3.25% ESI for employees earning up to ₹21,000/month.",
+  "contributions": [
+    {
+      "id": "epf",
+      "name": "EPF + EPS — employer contribution",
+      "formula": "percent",
+      "params": {
+        "rate": 0.12,
+        "cap": 300000
+      },
+      "rateLabel": "12% of PF wages, capped at ₹25,000/month (₹3,00,000/yr); 8.33% goes to EPS",
+      "agency": "Employees' Provident Fund Organisation (EPFO)"
+    },
+    {
+      "id": "edli",
+      "name": "EDLI (deposit-linked insurance) — employer",
+      "formula": "percent",
+      "params": {
+        "rate": 0.005,
+        "cap": 300000
+      },
+      "rateLabel": "0.50%, capped at ₹25,000/month",
+      "agency": "EPFO"
+    },
+    {
+      "id": "epf_admin",
+      "name": "EPF administrative charges — employer",
+      "formula": "percent",
+      "params": {
+        "rate": 0.005,
+        "cap": 300000
+      },
+      "rateLabel": "0.50% (establishment minimum ₹500/month)",
+      "agency": "EPFO"
+    },
+    {
+      "id": "esi",
+      "name": "Employees' State Insurance (ESI) — employer",
+      "formula": "percentIfAtOrBelow",
+      "params": {
+        "rate": 0.0325,
+        "eligibilityLimit": 252000
+      },
+      "rateLabel": "3.25% if monthly wages ≤ ₹21,000 (₹2,52,000/yr)",
+      "agency": "Employees' State Insurance Corporation (ESIC)"
+    }
+  ],
+  "mandatoryExtras": [],
+  "notes": [
+    "The calculator treats the salary entered as PF wages (basic + DA). If basic + DA is lower than gross CTC, actual PF contributions may be lower; under the Labour Codes the 'wages' definition can also require add-backs.",
+    "Many employers contribute PF on actual PF wages above the ceiling by agreement; the calculator applies the statutory ceiling.",
+    "Gratuity (15 days' wages per year of service, payable after 5 years) is a deferred statutory liability, roughly 4.81% of wages per year, and is shown as a note, not included in the total.",
+    "State professional tax and Labour Welfare Fund contributions vary by state and are excluded.",
+    "Establishments with fewer than 20 employees may contribute 10% instead of 12%; the calculator uses 12%."
+  ],
+  "sources": [
+    {
+      "name": "Press Information Bureau — EPFO wage ceiling enhanced from ₹15,000 to ₹25,000 per month (23 Sep 2026)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2314111",
+      "note": "Gazette notification 17 Sep 2026"
+    },
+    {
+      "name": "EPFO Annual Report 2024-25",
+      "url": "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual-Report-2024-25.pdf",
+      "note": "Employer 12% (3.67% EPF + 8.33% EPS); EDLI 0.5%"
+    },
+    {
+      "name": "EPFO present rates of contribution (contribution rate details)",
+      "url": "https://www.viipl.org/assets/NotificationCirculation/EPF/Contribution-Rate-details.pdf",
+      "note": "Admin charges 0.50% w.e.f. 01-06-2018, minimum ₹500/month (EPFO rate sheet circulated by EPFO regional office)"
+    },
+    {
+      "name": "ESIC — Contribution",
+      "url": "https://esic.gov.in/contribution",
+      "note": "Employer 3.25%, employee 0.75%"
+    },
+    {
+      "name": "ESIC — Coverage",
+      "url": "https://www.esic.gov.in/coverage",
+      "note": "Wage limit ₹21,000/month"
+    }
+  ]
+}

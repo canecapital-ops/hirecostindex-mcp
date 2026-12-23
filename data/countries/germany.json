@@ -1,0 +1,111 @@
+{
+  "slug": "germany",
+  "type": "country",
+  "name": "Germany",
+  "adjective": "German",
+  "currency": "EUR",
+  "locale": "de-DE",
+  "effectiveYear": "2026 (calendar year)",
+  "lastVerifiedDate": "2026-12-20",
+  "defaultSalary": 60000,
+  "salaryMin": 15000,
+  "salaryMax": 200000,
+  "salaryStep": 500,
+  "summary": "German employers pay roughly half of pension, unemployment, health and long-term care insurance, plus the insolvency levy. Contributions stop at the annual contribution ceilings (Beitragsbemessungsgrenzen).",
+  "contributions": [
+    {
+      "id": "rv",
+      "name": "Pension insurance (Rentenversicherung) — employer half",
+      "formula": "percent",
+      "params": {
+        "rate": 0.093,
+        "cap": 101400
+      },
+      "rateLabel": "9.30% (half of 18.6%), up to €101,400/yr",
+      "agency": "Deutsche Rentenversicherung"
+    },
+    {
+      "id": "av",
+      "name": "Unemployment insurance (Arbeitslosenversicherung) — employer half",
+      "formula": "percent",
+      "params": {
+        "rate": 0.013,
+        "cap": 101400
+      },
+      "rateLabel": "1.30% (half of 2.6%), up to €101,400/yr",
+      "agency": "Bundesagentur für Arbeit"
+    },
+    {
+      "id": "kv",
+      "name": "Health insurance (Krankenversicherung) — employer half incl. average Zusatzbeitrag",
+      "formula": "percent",
+      "params": {
+        "rate": 0.0875,
+        "cap": 69750
+      },
+      "rateLabel": "8.75% (half of 14.6% + 2.9% average additional contribution), up to €69,750/yr",
+      "agency": "Bundesministerium für Gesundheit"
+    },
+    {
+      "id": "pv",
+      "name": "Long-term care insurance (Pflegeversicherung) — employer share",
+      "formula": "percent",
+      "params": {
+        "rate": 0.018,
+        "cap": 69750
+      },
+      "rateLabel": "1.80% (employer share of 3.6%; 1.30% in Saxony), up to €69,750/yr",
+      "agency": "Bundesministerium für Gesundheit"
+    },
+    {
+      "id": "u3",
+      "name": "Insolvency levy (Insolvenzgeldumlage)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.0015,
+        "cap": 101400
+      },
+      "rateLabel": "0.15% (2026), up to the pension ceiling",
+      "agency": "Bundesagentur für Arbeit"
+    }
+  ],
+  "mandatoryExtras": [],
+  "notes": [
+    "Accident insurance (Berufsgenossenschaft) and the U1/U2 sick-pay and maternity levies vary by industry and health fund and are excluded.",
+    "The health-fund additional contribution (Zusatzbeitrag) is fund-specific; the calculator uses the 2026 average of 2.9%.",
+    "Published 2027 changes (not applied): pension ceiling rises to €8,850/month (€106,200/yr) and the insolvency levy falls to 0.12% (Bundesrat decision 18 Dec 2026, pending publication). Pension rate stays 18.6%.",
+    "Germany has no statutory 13th salary; holiday and Christmas bonuses are contractual or set by collective agreement."
+  ],
+  "sources": [
+    {
+      "name": "Sozialversicherungsrechengrößen-Verordnung 2026 (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/svbezgrv_2026/BJNR1160A0025.html",
+      "note": "Pension ceiling €101,400; JAEG §6(7) €69,750"
+    },
+    {
+      "name": "BMG — Beiträge der gesetzlichen Krankenversicherung",
+      "url": "https://www.bundesgesundheitsministerium.de/beitraege",
+      "note": "14.6% general rate, 2.9% average Zusatzbeitrag 2026, ceiling €69,750"
+    },
+    {
+      "name": "BMG — Finanzierung der Pflegeversicherung",
+      "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung",
+      "note": "3.6% total, employer 1.8%"
+    },
+    {
+      "name": "§ 341 SGB III — Beitragssatz (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_3/__341.html",
+      "note": "Unemployment insurance 2.6%"
+    },
+    {
+      "name": "Deutsche Rentenversicherung — Änderungen zum 1. Januar 2027 (14 Dec 2026)",
+      "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Pressemitteilungen/Pressemitteilungen-aktuell/2026/2026-12-14-rv-aenderungen-2027",
+      "note": "Pension rate 18.6%; 2027 ceiling"
+    },
+    {
+      "name": "Techniker Krankenkasse — Insolvenzgeldumlage 2026/2027",
+      "url": "https://www.tk.de/firmenkunden/versicherung/beitraege-faq-und-mehr/zahlen-und-grenzwerte/insolvenzgeldumlage-2047584",
+      "note": "0.15% in 2026; 0.12% in 2027"
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "slug": "philippines",
+  "type": "country",
+  "name": "Philippines",
+  "adjective": "Philippine",
+  "currency": "PHP",
+  "locale": "en-PH",
+  "effectiveYear": "2026 (SSS schedule effective January 2025; PhilHealth 5%)",
+  "lastVerifiedDate": "2026-12-20",
+  "defaultSalary": 480000,
+  "salaryMin": 120000,
+  "salaryMax": 3000000,
+  "salaryStep": 5000,
+  "summary": "Philippine employers pay the employer share of SSS (10% of the monthly salary credit plus ECC), half of the 5% PhilHealth premium, and 2% Pag-IBIG, and must pay a 13th-month pay of 1/12 of annual basic salary.",
+  "contributions": [
+    {
+      "id": "sss",
+      "name": "SSS — employer share (regular SS + MPF + EC)",
+      "formula": "monthlyTableAnnualized",
+      "params": {
+        "rows": [
+          {
+            "maxMonthly": 5249.99,
+            "msc": 5000,
+            "employerMonthly": 510.0
+          },
+          {
+            "maxMonthly": 5749.99,
+            "msc": 5500,
+            "employerMonthly": 560.0
+          },
+          {
+            "maxMonthly": 6249.99,
+            "msc": 6000,
+            "employerMonthly": 610.0
+          },
+          {
+            "maxMonthly": 6749.99,
+            "msc": 6500,
+            "employerMonthly": 660.0
+          },
+          {
+            "maxMonthly": 7249.99,
+            "msc": 7000,
+            "employerMonthly": 710.0
+          },
+          {
+            "maxMonthly": 7749.99,
+            "msc": 7500,
+            "employerMonthly": 760.0
+          },
+          {
+            "maxMonthly": 8249.99,
+            "msc": 8000,
+            "employerMonthly": 810.0
+          },
+          {
+            "maxMonthly": 8749.99,
+            "msc": 8500,
+            "employerMonthly": 860.0
+          },
+          {
+            "maxMonthly": 9249.99,
+            "msc": 9000,
+            "employerMonthly": 910.0
+          },
+          {
+            "maxMonthly": 9749.99,
+            "msc": 9500,
+            "employerMonthly": 960.0
+          },
+          {
+            "maxMonthly": 10249.99,
+            "msc": 10000,
+            "employerMonthly": 1010.0
+          },
+          {
+            "maxMonthly": 10749.99,
+            "msc": 10500,
+            "employerMonthly": 1060.0
+          },
+          {
+            "maxMonthly": 11249.99,
+            "msc": 11000,
+            "employerMonthly": 1110.0
+          },
+          {
+            "maxMonthly": 11749.99,
+            "msc": 11500,
+            "employerMonthly": 1160.0
+          },
+          {
+            "maxMonthly": 12249.99,
+            "msc": 12000,
+            "employerMonthly": 1210.0
+          },
+          {
+            "maxMonthly": 12749.99,
+            "msc": 12500,
+            "employerMonthly": 1260.0
+          },
+          {
+            "maxMonthly": 13249.99,
+            "msc": 13000,
+            "employerMonthly": 1310.0
+          },
+          {
+            "maxMonthly": 13749.99,
+            "msc": 13500,
+            "employerMonthly": 1360.0
+          },
+          {
+            "maxMonthly": 14249.99,
+            "msc": 14000,
+            "employerMonthly": 1410.0
+          },
+          {
+            "maxMonthly": 14749.99,
+            "msc": 14500,
+            "employerMonthly": 1460.0
+          },
+          {
+            "maxMonthly": 15249.99,
+            "msc": 15000,
+            "employerMonthly": 1530.0
+          },
+          {
+            "maxMonthly": 15749.99,
+            "msc": 15500,
+            "employerMonthly": 1580.0
+          },
+          {
+            "maxMonthly": 16249.99,
+            "msc": 16000,
+            "employerMonthly": 1630.0
+          },
+          {
+            "maxMonthly": 16749.99,
+            "msc": 16500,
+            "employerMonthly": 1680.0
+          },
+          {
+            "maxMonthly": 17249.99,
+            "msc": 17000,
+            "employerMonthly": 1730.0
+          },
+          {
+            "maxMonthly": 17749.99,
+            "msc": 17500,
+            "employerMonthly": 1780.0
+          },
+          {
+            "maxMonthly": 18249.99,
+            "msc": 18000,
+            "employerMonthly": 1830.0
+          },
+          {
+            "maxMonthly": 18749.99,
+            "msc": 18500,
+            "employerMonthly": 1880.0
+          },
+          {
+            "maxMonthly": 19249.99,
+            "msc": 19000,
+            "employerMonthly": 1930.0
+          },
+          {
+            "maxMonthly": 19749.99,
+            "msc": 19500,
+            "employerMonthly": 1980.0
+          },
+          {
+            "maxMonthly": 20249.99,
+            "msc": 20000,
+            "employerMonthly": 2030.0
+          },
+          {
+            "maxMonthly": 20749.99,
+            "msc": 20500,
+            "employerMonthly": 2080.0
+          },
+          {
+            "maxMonthly": 21249.99,
+            "msc": 21000,
+            "employerMonthly": 2130.0
+          },
+          {
+            "maxMonthly": 21749.99,
+            "msc": 21500,
+            "employerMonthly": 2180.0
+          },
+          {
+            "maxMonthly": 22249.99,
+            "msc": 22000,
+            "employerMonthly": 2230.0
+          },
+          {
+            "maxMonthly": 22749.99,
+            "msc": 22500,
+            "employerMonthly": 2280.0
+          },
+          {
+            "maxMonthly": 23249.99,
+            "msc": 23000,
+            "employerMonthly": 2330.0
+          },
+          {
+            "maxMonthly": 23749.99,
+            "msc": 23500,
+            "employerMonthly": 2380.0
+          },
+          {
+            "maxMonthly": 24249.99,
+            "msc": 24000,
+            "employerMonthly": 2430.0
+          },
+          {
+            "maxMonthly": 24749.99,
+            "msc": 24500,
+            "employerMonthly": 2480.0
+          },
+          {
+            "maxMonthly": 25249.99,
+            "msc": 25000,
+            "employerMonthly": 2530.0
+          },
+          {
+            "maxMonthly": 25749.99,
+            "msc": 25500,
+            "employerMonthly": 2580.0
+          },
+          {
+            "maxMonthly": 26249.99,
+            "msc": 26000,
+            "employerMonthly": 2630.0
+          },
+          {
+            "maxMonthly": 26749.99,
+            "msc": 26500,
+            "employerMonthly": 2680.0
+          },
+          {
+            "maxMonthly": 27249.99,
+            "msc": 27000,
+            "employerMonthly": 2730.0
+          },
+          {
+            "maxMonthly": 27749.99,
+            "msc": 27500,
+            "employerMonthly": 2780.0
+          },
+          {
+            "maxMonthly": 28249.99,
+            "msc": 28000,
+            "employerMonthly": 2830.0
+          },
+          {
+            "maxMonthly": 28749.99,
+            "msc": 28500,
+            "employerMonthly": 2880.0
+          },
+          {
+            "maxMonthly": 29249.99,
+            "msc": 29000,
+            "employerMonthly": 2930.0
+          },
+          {
+            "maxMonthly": 29749.99,
+            "msc": 29500,
+            "employerMonthly": 2980.0
+          },
+          {
+            "maxMonthly": 30249.99,
+            "msc": 30000,
+            "employerMonthly": 3030.0
+          },
+          {
+            "maxMonthly": 30749.99,
+            "msc": 30500,
+            "employerMonthly": 3080.0
+          },
+          {
+            "maxMonthly": 31249.99,
+            "msc": 31000,
+            "employerMonthly": 3130.0
+          },
+          {
+            "maxMonthly": 31749.99,
+            "msc": 31500,
+            "employerMonthly": 3180.0
+          },
+          {
+            "maxMonthly": 32249.99,
+            "msc": 32000,
+            "employerMonthly": 3230.0
+          },
+          {
+            "maxMonthly": 32749.99,
+            "msc": 32500,
+            "employerMonthly": 3280.0
+          },
+          {
+            "maxMonthly": 33249.99,
+            "msc": 33000,
+            "employerMonthly": 3330.0
+          },
+          {
+            "maxMonthly": 33749.99,
+            "msc": 33500,
+            "employerMonthly": 3380.0
+          },
+          {
+            "maxMonthly": 34249.99,
+            "msc": 34000,
+            "employerMonthly": 3430.0
+          },
+          {
+            "maxMonthly": 34749.99,
+            "msc": 34500,
+            "employerMonthly": 3480.0
+          },
+          {
+            "maxMonthly": 1000000000000.0,
+            "msc": 35000,
+            "employerMonthly": 3530.0
+          }
+        ]
+      },
+      "rateLabel": "10% employer share of MSC (₱5,000–₱35,000) + EC ₱10/₱30 per month",
+      "agency": "Social Security System (SSS)"
+    },
+    {
+      "id": "philhealth",
+      "name": "PhilHealth — employer half",
+      "formula": "monthlyFloorCeilingPercent",
+      "params": {
+        "rate": 0.025,
+        "floorMonthly": 10000,
+        "ceilingMonthly": 100000
+      },
+      "rateLabel": "2.5% (half of 5%), income floor ₱10,000, ceiling ₱100,000 per month",
+      "agency": "Philippine Health Insurance Corporation"
+    },
+    {
+      "id": "pagibig",
+      "name": "Pag-IBIG Fund — employer share",
+      "formula": "monthlyFloorCeilingPercent",
+      "params": {
+        "rate": 0.02,
+        "ceilingMonthly": 10000
+      },
+      "rateLabel": "2% of monthly compensation up to ₱10,000 (max ₱200/month)",
+      "agency": "Pag-IBIG Fund (HDMF)"
+    }
+  ],
+  "mandatoryExtras": [
+    {
+      "id": "13th",
+      "name": "13th-month pay",
+      "fractionOfAnnualSalary": 0.0833333333,
+      "note": "1/12 of basic salary earned within the calendar year (PD 851)."
+    }
+  ],
+  "notes": [
+    "Enter annual basic salary (12 × monthly basic). SSS uses the monthly salary credit bracket table from SSS Circular 2024-006 (effective January 2025).",
+    "PhilHealth premium rate of 5.0% with ₱10,000 floor and ₱100,000 ceiling is from PhilHealth Advisory 2025-0002; later advisories were reported to keep 5% but could not be retrieved directly.",
+    "Regional minimum wages vary; the calculator assumes a regular private-sector employee."
+  ],
+  "sources": [
+    {
+      "name": "SSS — Contribution Table (Circular No. 2024-006, effective January 2025)",
+      "url": "https://www.sss.gov.ph/sss-contribution-table/",
+      "note": "Employer 10% share, MSC up to ₱35,000, EC ₱10/₱30"
+    },
+    {
+      "name": "PhilHealth Advisory No. 2025-0002 — Premium contribution for direct contributors",
+      "url": "https://www.philhealth.gov.ph/advisories/2025/PA2025-0002.pdf",
+      "note": "5.0%, floor ₱10,000, ceiling ₱100,000"
+    },
+    {
+      "name": "Presidential Communications Office — Pag-IBIG new rates starting February 2024",
+      "url": "https://pco.gov.ph/other_releases/pag-ibig-members-to-gain-more-benefits-under-new-rates-starting-february-2024/",
+      "note": "2% employer share, max fund salary ₱10,000"
+    },
+    {
+      "name": "Presidential Decree No. 851 (Lawphil)",
+      "url": "https://lawphil.net/statutes/presdecs/pd1975/pd_851_1975.html",
+      "note": "13th-month pay = 1/12 of basic salary"
+    }
+  ]
+}

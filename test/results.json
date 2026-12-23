@@ -1,0 +1,1064 @@
+{
+  "plugin": "hirecostindex",
+  "timestamp": "2026-12-23T02:10:42.647Z",
+  "passed": 211,
+  "failed": 0,
+  "total": 211,
+  "checks": [
+    {
+      "name": "health status 200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "health auth none",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "health dataset sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5 tools registered",
+      "pass": true,
+      "detail": "got 5"
+    },
+    {
+      "name": "tool readOnlyHint: list_coverage",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tool readOnlyHint: calculate_employer_cost",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tool readOnlyHint: compare_w2_vs_1099",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tool readOnlyHint: compare_jurisdictions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tool readOnlyHint: get_calculator_url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: 10 countries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: 8 states",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc australia: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc australia: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc australia: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc australia: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc australia: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc australia: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc australia: totalCost matches engine",
+      "pass": true,
+      "detail": "106400 vs 106400"
+    },
+    {
+      "name": "calc australia: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc brazil: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc brazil: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc brazil: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc brazil: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc brazil: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc brazil: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc brazil: totalCost matches engine",
+      "pass": true,
+      "detail": "113090 vs 113090"
+    },
+    {
+      "name": "calc brazil: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc canada: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc canada: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc canada: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc canada: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc canada: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc canada: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc canada: totalCost matches engine",
+      "pass": true,
+      "detail": "86018.75 vs 86018.75"
+    },
+    {
+      "name": "calc canada: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc germany: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc germany: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc germany: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc germany: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc germany: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc germany: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc germany: totalCost matches engine",
+      "pass": true,
+      "detail": "72780 vs 72780"
+    },
+    {
+      "name": "calc germany: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc india: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc india: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc india: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc india: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc india: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc india: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc india: totalCost matches engine",
+      "pass": true,
+      "detail": "1239000 vs 1239000"
+    },
+    {
+      "name": "calc india: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc mexico: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc mexico: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc mexico: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc mexico: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc mexico: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc mexico: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc mexico: totalCost matches engine",
+      "pass": true,
+      "detail": "463106.15 vs 463106.15"
+    },
+    {
+      "name": "calc mexico: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc philippines: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc philippines: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc philippines: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc philippines: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc philippines: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc philippines: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc philippines: totalCost matches engine",
+      "pass": true,
+      "detail": "576760 vs 576760"
+    },
+    {
+      "name": "calc philippines: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc poland: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc poland: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc poland: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc poland: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc poland: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc poland: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc poland: totalCost matches engine",
+      "pass": true,
+      "detail": "144576 vs 144576"
+    },
+    {
+      "name": "calc poland: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc spain: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc spain: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc spain: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc spain: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc spain: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc spain: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc spain: totalCost matches engine",
+      "pass": true,
+      "detail": "46252.5 vs 46252.5"
+    },
+    {
+      "name": "calc spain: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc uk: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc uk: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc uk: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc uk: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc uk: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc uk: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc uk: totalCost matches engine",
+      "pass": true,
+      "detail": "52162.8 vs 52162.8"
+    },
+    {
+      "name": "calc uk: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc texas: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc texas: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc texas: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc texas: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc texas: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc texas: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc texas: totalCost matches engine",
+      "pass": true,
+      "detail": "81022.5 vs 81022.5"
+    },
+    {
+      "name": "calc texas: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc california: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc california: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc california: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc california: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc california: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc california: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc california: totalCost matches engine",
+      "pass": true,
+      "detail": "81024.5 vs 81024.5"
+    },
+    {
+      "name": "calc california: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc florida: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc florida: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc florida: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc florida: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc florida: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc florida: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc florida: totalCost matches engine",
+      "pass": true,
+      "detail": "80968.5 vs 80968.5"
+    },
+    {
+      "name": "calc florida: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc new-york: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc new-york: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc new-york: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc new-york: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc new-york: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc new-york: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc new-york: totalCost matches engine",
+      "pass": true,
+      "detail": "81514.3 vs 81514.3"
+    },
+    {
+      "name": "calc new-york: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc delaware: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc delaware: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc delaware: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc delaware: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc delaware: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc delaware: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc delaware: totalCost matches engine",
+      "pass": true,
+      "detail": "80924.5 vs 80924.5"
+    },
+    {
+      "name": "calc delaware: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc georgia: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc georgia: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc georgia: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc georgia: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc georgia: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc georgia: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc georgia: totalCost matches engine",
+      "pass": true,
+      "detail": "81036 vs 81036"
+    },
+    {
+      "name": "calc georgia: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc illinois: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc illinois: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc illinois: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc illinois: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc illinois: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc illinois: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc illinois: totalCost matches engine",
+      "pass": true,
+      "detail": "81256.88 vs 81256.88"
+    },
+    {
+      "name": "calc illinois: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc north-carolina: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc north-carolina: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc north-carolina: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc north-carolina: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc north-carolina: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc north-carolina: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc north-carolina: totalCost matches engine",
+      "pass": true,
+      "detail": "81121.5 vs 81121.5"
+    },
+    {
+      "name": "calc north-carolina: contributionsTotal matches engine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 TX: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 TX: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 TX: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 TX: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 TX: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 TX: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 TX: diff > 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 CA: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 CA: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 CA: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 CA: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 CA: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 CA: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 CA: diff > 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 NY: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 NY: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 NY: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 NY: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 NY: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 NY: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 NY: diff > 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 FL: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 FL: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 FL: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 FL: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 FL: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 FL: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "w2vs1099 FL: diff > 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compare_jurisdictions: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compare_jurisdictions: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compare_jurisdictions: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compare_jurisdictions: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compare_jurisdictions: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compare_jurisdictions: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compare_jurisdictions: 4 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url CA: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url CA: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url CA: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url CA: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url CA: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url CA: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url CA path",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "uncovered country returns isError",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "uncovered state returns isError",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "live URL 200: https://hirecostindex.com/data/employer-cost-dataset.json",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://hirecostindex.com/employee-true-cost-calculator/",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://hirecostindex.com/1099-vs-w2-cost-calculator/",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://hirecostindex.com/australia-employer-cost-calculator/",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://hirecostindex.com/texas-payroll-tax-calculator/",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://hirecostindex.com/icons/icon-512.png",
+      "pass": true,
+      "detail": "status 200"
+    }
+  ]
+}

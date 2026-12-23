@@ -1,0 +1,108 @@
+{
+  "slug": "poland",
+  "type": "country",
+  "name": "Poland",
+  "adjective": "Polish",
+  "currency": "PLN",
+  "locale": "pl-PL",
+  "effectiveYear": "2026 (calendar year)",
+  "lastVerifiedDate": "2026-12-20",
+  "defaultSalary": 120000,
+  "salaryMin": 40000,
+  "salaryMax": 600000,
+  "salaryStep": 1000,
+  "summary": "Polish employers pay 9.76% pension and 6.5% disability contributions (both capped at the annual 30-fold limit of PLN 282,600 in 2026), accident insurance, the Labour Fund and Solidarity Fund, and FGŚP.",
+  "contributions": [
+    {
+      "id": "emerytalne",
+      "name": "Pension insurance (emerytalne) — employer half",
+      "formula": "percent",
+      "params": {
+        "rate": 0.0976,
+        "cap": 282600
+      },
+      "rateLabel": "9.76%, up to PLN 282,600/yr",
+      "agency": "ZUS"
+    },
+    {
+      "id": "rentowe",
+      "name": "Disability/survivors insurance (rentowe) — employer share",
+      "formula": "percent",
+      "params": {
+        "rate": 0.065,
+        "cap": 282600
+      },
+      "rateLabel": "6.50%, up to PLN 282,600/yr",
+      "agency": "ZUS"
+    },
+    {
+      "id": "wypadkowe",
+      "name": "Accident insurance (wypadkowe)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.0167
+      },
+      "rateLabel": "1.67% for payers with up to 9 insured (varies by industry for larger payers)",
+      "agency": "ZUS"
+    },
+    {
+      "id": "fp_fs",
+      "name": "Labour Fund (FP) + Solidarity Fund (FS)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.0245
+      },
+      "rateLabel": "2.45% (FP 1.00% + FS 1.45%)",
+      "agency": "ZUS"
+    },
+    {
+      "id": "fgsp",
+      "name": "Guaranteed Employee Benefits Fund (FGŚP)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.001
+      },
+      "rateLabel": "0.10%",
+      "agency": "ZUS"
+    },
+    {
+      "id": "ppk",
+      "name": "PPK employee capital plan — employer basic payment (optional)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.015
+      },
+      "optional": true,
+      "rateLabel": "1.5% if the employee participates in PPK",
+      "agency": "PFR Portal PPK"
+    }
+  ],
+  "mandatoryExtras": [],
+  "notes": [
+    "PPK is automatic but employees may opt out, so the 1.5% employer payment is shown separately and excluded from the headline total.",
+    "Accident insurance rate for employers with more than 9 insured depends on industry and claims; 1.67% is the rate ZUS uses for small payers.",
+    "Employee-paid contributions (pension 9.76%, disability 1.5%, sickness 2.45%, health 9%) are not employer costs."
+  ],
+  "sources": [
+    {
+      "name": "ZUS — Finansowanie składek na ubezpieczenia społeczne",
+      "url": "https://www.zus.pl/pracujacy/system-ubezpieczen-spolecznych-w-polsce/finansowanie-skladek-na-ubezpieczenia-spoleczne",
+      "note": "Employer 9.76% pension, 6.5% disability, accident entirely"
+    },
+    {
+      "name": "ZUS — Składki na ubezpieczenia (2026 limits)",
+      "url": "https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia",
+      "note": "2026 annual limit PLN 282,600; accident 1.67%; FP i FS 2.45%"
+    },
+    {
+      "name": "ZUS — FP, FS i FGŚP",
+      "url": "https://www.zus.pl/firmy/rozliczenia-z-zus/skladki-na-ubezpieczenia/fp-fs-i-fgsp",
+      "note": "FP 1.00%, FS 1.45%, FGŚP 0.10%"
+    },
+    {
+      "name": "Portal PPK — Wpłata podstawowa pracodawcy i pracownika",
+      "url": "https://mojeppk.pl/strefa-wiedzy/ile-wynosi-wplata-podstawowa-pracodawcy-a-ile-pracownika",
+      "note": "Employer basic payment 1.5%"
+    }
+  ]
+}

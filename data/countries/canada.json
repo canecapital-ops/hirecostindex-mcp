@@ -1,0 +1,76 @@
+{
+  "slug": "canada",
+  "type": "country",
+  "name": "Canada",
+  "adjective": "Canadian",
+  "currency": "CAD",
+  "locale": "en-CA",
+  "effectiveYear": "2026 (calendar year; 2027 rates published)",
+  "lastVerifiedDate": "2026-12-20",
+  "defaultSalary": 80000,
+  "salaryMin": 20000,
+  "salaryMax": 250000,
+  "salaryStep": 500,
+  "summary": "Canadian employers match employee CPP contributions (plus CPP2 on higher earnings) and pay 1.4× the employee EI premium. Figures model employment outside Quebec.",
+  "contributions": [
+    {
+      "id": "cpp",
+      "name": "Canada Pension Plan (CPP) — employer share",
+      "formula": "percentAboveThreshold",
+      "params": {
+        "rate": 0.0595,
+        "threshold": 3500,
+        "cap": 74600
+      },
+      "rateLabel": "5.95% of earnings between $3,500 and $74,600 (max $4,230.45)",
+      "agency": "Canada Revenue Agency"
+    },
+    {
+      "id": "cpp2",
+      "name": "Second additional CPP (CPP2) — employer share",
+      "formula": "percentOfBand",
+      "params": {
+        "rate": 0.04,
+        "from": 74600,
+        "to": 85000
+      },
+      "rateLabel": "4.00% of earnings between $74,600 and $85,000 (max $416)",
+      "agency": "Canada Revenue Agency"
+    },
+    {
+      "id": "ei",
+      "name": "Employment Insurance (EI) — employer premium (1.4 × employee rate)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.02282,
+        "cap": 68900
+      },
+      "rateLabel": "2.282% (1.63% × 1.4), up to $68,900 (max $1,572.30)",
+      "agency": "Canada Revenue Agency"
+    }
+  ],
+  "mandatoryExtras": [],
+  "notes": [
+    "Quebec uses the QPP and a reduced EI rate; Quebec is not modeled.",
+    "Provincial employer health taxes (e.g., Ontario EHT), workers' compensation premiums and provincial payroll taxes vary by province and payroll size and are excluded.",
+    "Published 2027 rates (not applied until 1 Jan 2027): CPP 5.95%→5.75%, YMPE $76,700; EI employee rate 1.64%, maximum insurable earnings $70,800.",
+    "Vacation pay and statutory holiday pay are part of wages and are not modeled as separate employer costs."
+  ],
+  "sources": [
+    {
+      "name": "CRA — CPP contribution rates, maximums and exemptions",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+      "note": "2026 YMPE $74,600, basic exemption $3,500, 5.95%; 2027 row published"
+    },
+    {
+      "name": "Canada.ca — Contributions to the Canada Pension Plan",
+      "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/contributions.html",
+      "note": "CPP2 band $74,600–$85,000, 4.00% each"
+    },
+    {
+      "name": "CRA — EI premium rates and maximums",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "note": "2026 MIE $68,900, 1.63%, max employer premium $1,572.30"
+    }
+  ]
+}

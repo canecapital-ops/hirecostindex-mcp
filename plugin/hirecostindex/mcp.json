@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hirecostindex": {
+      "type": "http",
+      "url": "https://REPLACE_WITH_PUBLIC_HTTPS_MCP_URL/mcp"
+    }
+  }
+}

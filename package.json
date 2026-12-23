@@ -1,0 +1,19 @@
+{
+  "name": "hirecostindex-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only MCP server (Streamable HTTP) for HireCostIndex statutory employer payroll cost and W-2 vs 1099 data.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server-node.mjs",
+    "test": "node test/verify.mjs",
+    "package:chatgpt": "bash scripts/build-chatgpt-zip.sh"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}

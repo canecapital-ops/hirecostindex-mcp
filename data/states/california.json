@@ -1,0 +1,126 @@
+{
+  "slug": "california",
+  "type": "state",
+  "name": "California",
+  "adjective": "California",
+  "currency": "USD",
+  "locale": "en-US",
+  "effectiveYear": "2026",
+  "lastVerifiedDate": "2026-12-20",
+  "defaultSalary": 75000,
+  "salaryMin": 20000,
+  "salaryMax": 400000,
+  "salaryStep": 1000,
+  "summary": "California employers pay federal Social Security (6.2% up to $184,500), Medicare (1.45%), FUTA (0.6% on the first $7,000) and California state unemployment insurance at the new-employer rate.",
+  "suta": {
+    "newEmployerRate": 0.034,
+    "wageBase": 7000
+  },
+  "stateContributions": [
+    {
+      "id": "suta",
+      "name": "California state unemployment insurance (new-employer rate)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.034,
+        "cap": 7000
+      },
+      "rateLabel": "3.4% new-employer UI rate for two to three years, first $7,000",
+      "agency": "California Employment Development Department"
+    },
+    {
+      "id": "ett",
+      "name": "California Employment Training Tax (ETT)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.001,
+        "cap": 7000
+      },
+      "rateLabel": "0.1% on the first $7,000 (2026)",
+      "agency": "California EDD"
+    }
+  ],
+  "notes": [
+    "New employers are assigned a 3.4% UI rate for two to three years.",
+    "SDI/Paid Family Leave is withheld from employees, not paid by employers.",
+    "California requires paid sick leave and has local minimum wages; these are not employer payroll taxes and are excluded."
+  ],
+  "sources": [
+    {
+      "name": "SSA — 2026 Cost-of-Living Adjustment Fact Sheet",
+      "url": "https://www.ssa.gov/news/en/cola/factsheets/2026.html",
+      "note": "2026 Social Security wage base $184,500; OASDI 6.2%; Medicare 1.45%"
+    },
+    {
+      "name": "IRS — Topic no. 759, FUTA",
+      "url": "https://www.irs.gov/taxtopics/tc759",
+      "note": "6.0% on first $7,000; credit up to 5.4%"
+    },
+    {
+      "name": "IRS — Publication 15 (Employer's Tax Guide)",
+      "url": "https://www.irs.gov/publications/p15"
+    },
+    {
+      "name": "EDD — Rates and Withholding",
+      "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/",
+      "note": "New employer UI 3.4%; 2026 taxable wage limit $7,000; ETT 0.1% for 2026"
+    }
+  ],
+  "mandatoryExtras": [],
+  "contributions": [
+    {
+      "id": "ss",
+      "name": "Social Security (employer share)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.062,
+        "cap": 184500
+      },
+      "rateLabel": "6.2% up to the 2026 wage base of $184,500",
+      "agency": "IRS / Social Security Administration"
+    },
+    {
+      "id": "medicare",
+      "name": "Medicare (employer share)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.0145
+      },
+      "rateLabel": "1.45%, no wage limit",
+      "agency": "IRS"
+    },
+    {
+      "id": "futa",
+      "name": "FUTA (net of 5.4% credit)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.006,
+        "cap": 7000
+      },
+      "rateLabel": "0.6% on the first $7,000 (6.0% less 5.4% credit)",
+      "agency": "IRS / US Department of Labor"
+    },
+    {
+      "id": "suta",
+      "name": "California state unemployment insurance (new-employer rate)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.034,
+        "cap": 7000
+      },
+      "rateLabel": "3.4% new-employer UI rate for two to three years, first $7,000",
+      "agency": "California Employment Development Department"
+    },
+    {
+      "id": "ett",
+      "name": "California Employment Training Tax (ETT)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.001,
+        "cap": 7000
+      },
+      "rateLabel": "0.1% on the first $7,000 (2026)",
+      "agency": "California EDD"
+    }
+  ]
+}

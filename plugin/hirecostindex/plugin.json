@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hirecostindex",
+  "version": "0.1.0",
+  "description": "Calculate statutory employer payroll taxes, mandatory extras, and W-2 vs 1099 costs for 10 countries and 8 US states from HireCostIndex, with links to free calculators.",
+  "author": {
+    "name": "Cane Capital LLC",
+    "url": "https://hirecostindex.com/"
+  },
+  "homepage": "https://hirecostindex.com/",
+  "license": "Dataset: free to cite with attribution to HireCostIndex and a link to https://hirecostindex.com/data/",
+  "keywords": [
+    "employer cost",
+    "payroll tax",
+    "w2 vs 1099",
+    "eor",
+    "international hiring",
+    "suta",
+    "fica"
+  ],
+  "extensions": {
+    "com.openai": {
+      "displayName": "HireCostIndex",
+      "shortDescription": "Statutory employer payroll cost & W-2 vs 1099 calculator for 10 countries and 8 US states.",
+      "category": "Business",
+      "privacyPolicyUrl": "https://hirecostindex.com/privacy/",
+      "termsOfServiceUrl": "https://hirecostindex.com/terms/",
+      "logoPath": "assets/logo.png"
+    }
+  }
+}

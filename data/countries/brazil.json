@@ -1,0 +1,113 @@
+{
+  "slug": "brazil",
+  "type": "country",
+  "name": "Brazil",
+  "adjective": "Brazilian",
+  "currency": "BRL",
+  "locale": "pt-BR",
+  "effectiveYear": "2026 (calendar year)",
+  "lastVerifiedDate": "2026-12-20",
+  "defaultSalary": 72000,
+  "salaryMin": 19452,
+  "salaryMax": 400000,
+  "salaryStep": 1000,
+  "summary": "Brazilian employers (CLT regime, lucro real/presumido) pay 20% employer INSS, RAT work-accident insurance (1–3%), the 2.5% salário-educação and 8% FGTS — all charged on salary plus the 13th salary and vacation pay with the constitutional one-third.",
+  "contributions": [
+    {
+      "id": "inss",
+      "name": "Employer INSS (contribuição patronal)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.2
+      },
+      "base": "salaryPlusExtras",
+      "rateLabel": "20% of remuneration incl. 13th salary and vacation",
+      "agency": "Receita Federal do Brasil"
+    },
+    {
+      "id": "rat",
+      "name": "RAT — work accident insurance (light-risk default, FAP 1.0)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.01
+      },
+      "base": "salaryPlusExtras",
+      "rateLabel": "1%, 2% or 3% by risk level × FAP (0.5–2.0); 1% assumed",
+      "agency": "Receita Federal do Brasil"
+    },
+    {
+      "id": "sal_edu",
+      "name": "Salário-educação",
+      "formula": "percent",
+      "params": {
+        "rate": 0.025
+      },
+      "base": "salaryPlusExtras",
+      "rateLabel": "2.5%",
+      "agency": "Receita Federal do Brasil"
+    },
+    {
+      "id": "fgts",
+      "name": "FGTS (severance fund)",
+      "formula": "percent",
+      "params": {
+        "rate": 0.08
+      },
+      "base": "salaryPlusExtras",
+      "rateLabel": "8% deposited monthly",
+      "agency": "Caixa Econômica Federal / FGTS"
+    }
+  ],
+  "mandatoryExtras": [
+    {
+      "id": "decimo",
+      "name": "13th salary (gratificação de Natal)",
+      "fractionOfAnnualSalary": 0.0833333333,
+      "note": "One extra monthly salary per year (Lei 4.090/1962)."
+    },
+    {
+      "id": "ferias",
+      "name": "Vacation pay + constitutional one-third",
+      "fractionOfAnnualSalary": 0.1111111111,
+      "note": "30 days' vacation paid plus one-third (CF art. 7, XVII), equal to 1/9 of annual salary."
+    }
+  ],
+  "notes": [
+    "Enter the annual base salary = 12 × monthly salary. The 13th salary and vacation + 1/3 are added on top.",
+    "Other 'terceiros' contributions (Sistema S, INCRA; typically bringing terceiros to ~5.8%) vary by sector and are excluded, so the result is a lower bound for many employers.",
+    "Companies under Simples Nacional often pay employer INSS inside the DAS; the calculator models the standard regime.",
+    "FGTS penalty of 40% on dismissal is contingent and excluded."
+  ],
+  "sources": [
+    {
+      "name": "Lei 8.212/1991 art. 22 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm",
+      "note": "Employer contribution 20%; RAT 1%/2%/3%"
+    },
+    {
+      "name": "Lei 8.036/1990 — FGTS (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
+      "note": "8% monthly deposit"
+    },
+    {
+      "name": "Lei 9.424/1996 art. 15 — salário-educação (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9424.htm",
+      "note": "2.5%"
+    },
+    {
+      "name": "Lei 4.090/1962 — 13th salary (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4090.htm",
+      "note": "1/12 per month worked"
+    },
+    {
+      "name": "Constituição Federal art. 7º, XVII (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "note": "Vacation paid with at least one-third more"
+    },
+    {
+      "name": "INSS — Tabela de contribuição mensal 2026",
+      "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal",
+      "note": "2026 employee brackets; minimum R$1,621"
+    }
+  ]
+}
